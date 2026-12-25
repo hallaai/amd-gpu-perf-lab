@@ -1,0 +1,136 @@
+{
+  "device": {
+    "backend": "hip",
+    "device": "AMD Radeon Pro V710 MxGPU",
+    "gpu": "V710",
+    "arch": "gfx1101",
+    "sm_or_cu_count": 27,
+    "memory_gb": 27.0,
+    "torch": "2.14.1+rocm7.2",
+    "gpu_runtime": "7.2.53211",
+    "triton": "3.8.0"
+  },
+  "results": {
+    "embedding": [
+      {
+        "workload": "embedding",
+        "variant": "v0 notebook: DataLoader+collate, Embedding+mask-mean, .item()",
+        "step_ms": 22.45109767500253,
+        "items_per_s": 91220.48416725216,
+        "loss_end": 0.11079573631286621,
+        "peak_mem_mb": 693.5296,
+        "gpu_busy_pct": 69.10069709987242,
+        "kernels_per_step": 62.0,
+        "kernel_ms_per_step": 15.513864999999996,
+        "top_kernels": [
+          "Optimizer.step#Adam.step",
+          "void at::native::(anonymous namespace)::sum_and_scatter<float, long>(long const*",
+          "void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(a"
+        ],
+        "eval_acc": 0.965087890625
+      },
+      {
+        "workload": "embedding",
+        "variant": "v1 data on GPU, no per-step sync",
+        "step_ms": 9.650435699995796,
+        "items_per_s": 212218.39755907518,
+        "loss_end": 0.07940466701984406,
+        "peak_mem_mb": 693.553664,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 63.0,
+        "kernel_ms_per_step": 15.090769,
+        "top_kernels": [
+          "Optimizer.step#Adam.step",
+          "void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(a",
+          "void at::native::(anonymous namespace)::sum_and_scatter<float, long>(long const*"
+        ],
+        "eval_acc": 0.963623046875
+      },
+      {
+        "workload": "embedding",
+        "variant": "v2 nn.EmbeddingBag (fused gather+mean)",
+        "step_ms": 7.995990099993833,
+        "items_per_s": 256128.38114964394,
+        "loss_end": 0.07940466701984406,
+        "peak_mem_mb": 751.427072,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 62.0,
+        "kernel_ms_per_step": 13.327888000000003,
+        "top_kernels": [
+          "Optimizer.step#Adam.step",
+          "void at::native::vectorized_elementwise_kernel<4, at::native::addcdiv_cuda_kerne",
+          "void at::native::vectorized_elementwise_kernel<4, at::native::addcmul_cuda_kerne"
+        ],
+        "eval_acc": 0.963623046875
+      },
+      {
+        "workload": "embedding",
+        "variant": "v2f nn.EmbeddingBag + fused Adam",
+        "step_ms": 4.588668649989813,
+        "items_per_s": 446316.8200224147,
+        "loss_end": 0.07940467447042465,
+        "peak_mem_mb": 628.576256,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 44.0,
+        "kernel_ms_per_step": 6.541428000000001,
+        "top_kernels": [
+          "Optimizer.step#Adam.step",
+          "void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(a",
+          "void at::native::(anonymous namespace)::sum_and_scatter<float, long>(long const*"
+        ],
+        "eval_acc": 0.963623046875
+      },
+      {
+        "workload": "embedding",
+        "variant": "v3 EmbeddingBag sparse grads + SparseAdam",
+        "step_ms": 7.313401449982848,
+        "items_per_s": 280033.85483574175,
+        "loss_end": 0.09626215696334839,
+        "peak_mem_mb": 562.488832,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 89.66666666666667,
+        "kernel_ms_per_step": 12.947881999999998,
+        "top_kernels": [
+          "Optimizer.step#SparseAdam.step",
+          "void at::native::apply::coalesceValuesKernel<float, float>(long*, long*, float*,",
+          "void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, lo"
+        ],
+        "eval_acc": 0.96337890625
+      },
+      {
+        "workload": "embedding",
+        "variant": "v4 Triton fused bag fwd/bwd + fused Adam",
+        "step_ms": 3.5413971500020125,
+        "items_per_s": 578302.8316942188,
+        "loss_end": 0.07940467447042465,
+        "peak_mem_mb": 546.99776,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 21.0,
+        "kernel_ms_per_step": 5.664864666666664,
+        "top_kernels": [
+          "Optimizer.step#Adam.step",
+          "void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(a",
+          "_bwd.kd"
+        ],
+        "eval_acc": 0.963623046875
+      },
+      {
+        "workload": "embedding",
+        "variant": "v5 torch.compile(mask-mean model) + fused Adam",
+        "step_ms": 3.253186875008396,
+        "items_per_s": 629536.5371516552,
+        "loss_end": 0.07940467447042465,
+        "peak_mem_mb": 547.128832,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 23.0,
+        "kernel_ms_per_step": 5.286051666666667,
+        "top_kernels": [
+          "Optimizer.step#Adam.step",
+          "void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(a",
+          "triton_poi_fused__to_copy_div_embedding_dense_backward_expand_mul_unsqueeze_3.kd"
+        ],
+        "eval_acc": 0.963623046875
+      }
+    ]
+  }
+}

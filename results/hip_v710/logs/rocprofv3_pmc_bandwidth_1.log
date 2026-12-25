@@ -1,0 +1,24 @@
+W1127 13:21:22.717250   14649 controller.cpp:92] Agent 1 (renderD128) has power_dpm_force_performance_level='auto'. Set it to 'profile_standard' (e.g. via rocm-smi) for stable GPU counter collection. Please refer to the rocprofv3 documentation, 'Setting GPU performance level for PMC profiling' section, for more information.
+W1127 13:21:22.717582   14649 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.202676 sec
+W1127 13:21:22.718067   14649 simple_timer.cpp:55] [rocprofv3] 'labs/bin/hip/bandwidth' ::     0.000000 sec
+W1127 13:21:22.726139   14649 tool.cpp:3776] HSA version 1.21.0 initialized (instance=0)
+W1127 13:21:23.163572   14649 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 107427589594768; priority and CU mask from the descriptor are not preserved
+W1127 13:21:24.533485   14649 simple_timer.cpp:55] [rocprofv3] 'labs/bin/hip/bandwidth' ::     1.815416 sec
+E1127 13:21:24.551193   14649 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_pmc_bandwidth_1/gpu-v710/14649_counter_collection.csv
+E1127 13:21:24.558860   14649 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_pmc_bandwidth_1/gpu-v710/14649_agent_info.csv
+W1127 13:21:24.560688   14649 simple_timer.cpp:55] [rocprofv3] output generation ::     0.026469 sec
+W1127 13:21:24.560724   14649 simple_timer.cpp:55] [rocprofv3] tool finalization ::     0.026507 sec
+W1127 13:21:24.560892   14652 tool.cpp:4682] [PPID=14648][PID=14649][TID=14652][signal_finalization_worker] rocprofv3 finalizing after signal 0...
+backend=HIP device="AMD Radeon Pro V710 MxGPU" SMs/CUs=27 warp=32 clock=2585MHz peak_dram(clock-derived, unreliable on AMD)=56GB/s smem/block=64KB regs/block=196608
+
+[lab01] n=67108864 floats (256 MiB per array), block=256
+  copy_naive                       1.791 ms        0.0 GFLOP/s    299.8 GB/s  err=0.00e+00  OK
+RESULT {"lab":"bandwidth","variant":"copy_naive","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":1.79066,"gflops":0.00,"gbps":299.82,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"bytes":536870912}
+  copy_grid_stride                 2.392 ms        0.0 GFLOP/s    224.5 GB/s  err=0.00e+00  OK
+RESULT {"lab":"bandwidth","variant":"copy_grid_stride","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":2.39181,"gflops":0.00,"gbps":224.46,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"bytes":536870912}
+  copy_float4                      1.870 ms        0.0 GFLOP/s    287.2 GB/s  err=0.00e+00  OK
+RESULT {"lab":"bandwidth","variant":"copy_float4","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":1.86958,"gflops":0.00,"gbps":287.16,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"bytes":536870912}
+  copy_uncoalesced                 6.493 ms        0.0 GFLOP/s     82.7 GB/s  err=0.00e+00  OK
+RESULT {"lab":"bandwidth","variant":"copy_uncoalesced","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":6.49267,"gflops":0.00,"gbps":82.69,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"bytes":536870912}
+  vadd_float4                      2.701 ms        0.0 GFLOP/s    298.1 GB/s  err=0.00e+00  OK
+RESULT {"lab":"bandwidth","variant":"vadd_float4","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":2.70111,"gflops":0.00,"gbps":298.14,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"bytes":805306368}

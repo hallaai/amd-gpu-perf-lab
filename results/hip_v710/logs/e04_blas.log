@@ -1,0 +1,98 @@
+USDT:2026-11-27 13:19:37 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:37 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:38 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:38 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:38 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:38 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:38 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:38 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+[W1127 13:19:39.224479674 Context.cpp:599] Warning: Attempting to use CK GEMM on an unsupported architecture! Cannot set blas backend to CK (function operator())
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:39 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+[W1127 13:19:40.903804891 Context.cpp:629] Warning: torch.backends.cuda.preferred_blas_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:40 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:41 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:41 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+
+== A_kernels_per_shape (hip) ==
+   {'shape': 'square 4096 fp16', 'ms': 3.2305, 'tflops': 42.5444, 'blas_kernels': ['Cijk_Ailk_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS3_ASE_ASGT_ASLT_ASM_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DTVB0_DVO0_ETSP_EPS1_ELFLR0_EMLL0_FSSC10_FL0_GLVWA8_GLVWB8_GRCGA1_GRCGB1_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA1101_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW16_LWPMn1_LDW0_FMA_MIAV1_MDA2_MO40_MMFGLC_MKFGSU256_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR1_PKA0_SIA1_SLW1_SS1_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW2_SNLL0_TSGRA0_TSGRB0_TT4_64_TLDS1_UMLDSA0_UMLDSB1_U64SL1_USFGROn1_VAW2_VSn1_VW2_VWB2_VFLRP0_WSGRA1_WSGRB1_WS32_WG32_4_1_WGM4.kd']}
+   {'shape': 'square 4096 fp32', 'ms': 18.3287, 'tflops': 7.4986, 'blas_kernels': ['Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASM_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DTVB0_DVO0_ETSP_EPS1_ELFLR0_EMLL0_FSSC10_FL0_GLVWA1_GLVWB1_GRCGA1_GRCGB1_GRPM1_GRVW1_GSU1_GSUASB_GLS0_ISA1101_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW1_LWPMn1_LDW0_FMA_MIAV0_MDA2_MO40_MMFGLC_MKFGSU256_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR1_PKA0_SIA1_SLW1_SS0_SU32_SUM0_SUS256_SCIUI1_SPO0_SRVW0_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT4_8_TLDS0_UMLDSA0_UMLDSB0_U64SL1_USFGROn1_VAW1_VSn1_VW1_VWB1_VFLRP0_WSGRA0_WSGRB0_WS64_WG16_16_1_WGM8.kd']}
+   {'shape': 'decode GEMV M=1', 'ms': 0.0948, 'tflops': 0.3541, 'blas_kernels': ['Cijk_Ailk_Bljk_HHS_BH_MT64x64x32_MI16x16x16x1_SN_1LDSB1_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASM_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DTVB0_DVO0_ETSP_EPS1_ELFLR0_EMLL0_FSSC10_FL0_GLVWA4_GLVWB4_GRCGA1_GRCGB1_GRPM1_GRVW4_GSU1_GSUASB_GLS0_ISA1101_IU2_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW16_LWPMn1_LDW0_FMA_MIAV1_MDA2_MO40_MMFGLC_MKFGSU256_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR1_PKA0_SIA2_SLW1_SS1_SU32_SUM0_SUS256_SCIUI1_SPO0_SRVW0_SSO0_SVW1_SNLL0_TSGRA0_TSGRB0_TT2_32_TLDS1_UMLDSA0_UMLDSB1_U64SL1_USFGROn1_VAW2_VSn1_VW1_VWB2_VFLRP0_WSGRA1_WSGRB1_WS32_WG32_4_1_WGM8.kd']}
+   {'shape': 'small batch M=16', 'ms': 0.0897, 'tflops': 5.9825, 'blas_kernels': ['Cijk_Ailk_Bljk_HHS_BH_MT64x64x32_MI16x16x16x1_SN_1LDSB1_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASM_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DTVB0_DVO0_ETSP_EPS1_ELFLR0_EMLL0_FSSC10_FL0_GLVWA4_GLVWB4_GRCGA1_GRCGB1_GRPM1_GRVW4_GSU1_GSUASB_GLS0_ISA1101_IU2_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW16_LWPMn1_LDW0_FMA_MIAV1_MDA2_MO40_MMFGLC_MKFGSU256_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR1_PKA0_SIA2_SLW1_SS1_SU32_SUM0_SUS256_SCIUI1_SPO0_SRVW0_SSO0_SVW1_SNLL0_TSGRA0_TSGRB0_TT2_32_TLDS1_UMLDSA0_UMLDSB1_U64SL1_USFGROn1_VAW2_VSn1_VW1_VWB2_VFLRP0_WSGRA1_WSGRB1_WS32_WG32_4_1_WGM8.kd']}
+   {'shape': 'odd 4095 fp16', 'ms': 4.462, 'tflops': 30.7795, 'blas_kernels': ['Cijk_Ailk_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS3_ASE_ASGT_ASLT_ASM_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DTVB0_DVO0_ETSP_EPS1_ELFLR0_EMLL0_FSSC10_FL0_GLVWA8_GLVWB8_GRCGA1_GRCGB1_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA1101_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW16_LWPMn1_LDW0_FMA_MIAV1_MDA2_MO40_MMFGLC_MKFGSU256_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR1_PKA0_SIA1_SLW1_SS1_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW2_SNLL0_TSGRA0_TSGRB0_TT4_64_TLDS1_UMLDSA0_UMLDSB1_U64SL1_USFGROn1_VAW2_VSn1_VW2_VWB2_VFLRP0_WSGRA1_WSGRB1_WS32_WG32_4_1_WGM4.kd']}
+   {'shape': 'long K (split-K) 256x256x65536', 'ms': 0.9383, 'tflops': 9.1543, 'blas_kernels': ['Cijk_Ailk_Bljk_HHS_BH_MT32x32x32_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASM_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DTVB0_DVO0_ETSP_EPS1_ELFLR0_EMLL0_FSSC10_FL0_GLVWA8_GLVWB8_GRCGA1_GRCGB1_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA1101_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW16_LWPMn1_LDW0_FMA_MIAV1_MDA2_MO40_MMFGLC_MKFGSU256_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR1_PKA0_SIA1_SLW1_SS1_SU32_SUM0_SUS128_SCIUI1_SPO0_SRVW0_SSO0_SVW1_SNLL0_TSGRA0_TSGRB0_TT1_16_TLDS1_UMLDSA0_UMLDSB1_U64SL1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WS32_WG32_4_1_WGM8.kd']}
+   {'shape': 'MLP up-proj 8192x4096x1024', 'ms': 1.482, 'tflops': 46.3684, 'blas_kernels': ['Cijk_Ailk_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS3_ASE_ASGT_ASLT_ASM_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DTVB0_DVO0_ETSP_EPS1_ELFLR0_EMLL0_FSSC10_FL0_GLVWA8_GLVWB8_GRCGA1_GRCGB1_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA1101_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW16_LWPMn1_LDW0_FMA_MIAV1_MDA2_MO40_MMFGLC_MKFGSU256_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR1_PKA0_SIA1_SLW1_SS1_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW2_SNLL0_TSGRA0_TSGRB0_TT4_64_TLDS1_UMLDSA0_UMLDSB1_U64SL1_USFGROn1_VAW2_VSn1_VW2_VWB2_VFLRP0_WSGRA1_WSGRB1_WS32_WG32_4_1_WGM8.kd']}
+
+== B_blas_backends (hip) ==
+   {'default_library': '_BlasBackend.Cublas'}
+   {'library': 'cublas', 'active': '_BlasBackend.Cublas', 'shape': 'square 4096 fp16', 'ms': 3.9296, 'tflops': 34.9757, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AM'}
+   {'library': 'cublas', 'active': '_BlasBackend.Cublas', 'shape': 'decode GEMV M=1', 'ms': 0.1265, 'tflops': 0.2653, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_MT64x64x32_MI16x16x16x1_SN_1LDSB1_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS'}
+   {'library': 'cublas', 'active': '_BlasBackend.Cublas', 'shape': 'small batch M=16', 'ms': 0.1131, 'tflops': 4.7468, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_MT64x64x32_MI16x16x16x1_SN_1LDSB1_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS'}
+   {'library': 'cublas', 'active': '_BlasBackend.Cublas', 'shape': 'odd 4095 fp16', 'ms': 4.3623, 'tflops': 31.4828, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AM'}
+   {'library': 'cublas', 'active': '_BlasBackend.Cublas', 'shape': 'long K (split-K) 256x256x65536', 'ms': 0.9255, 'tflops': 9.2809, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_MT32x32x32_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS'}
+   {'library': 'cublas', 'active': '_BlasBackend.Cublas', 'shape': 'MLP up-proj 8192x4096x1024', 'ms': 1.4863, 'tflops': 46.2349, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AM'}
+   {'library': 'cublaslt', 'active': '_BlasBackend.Cublaslt', 'shape': 'square 4096 fp16', 'ms': 3.9064, 'tflops': 35.1833, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_Bias_HA_S_SAV_UserArgs_MT96x96x32_MI16x16x1_SN_LDSB0_AFC1_AFEM1_AFEM'}
+   {'library': 'cublaslt', 'active': '_BlasBackend.Cublaslt', 'shape': 'decode GEMV M=1', 'ms': 0.1294, 'tflops': 0.2593, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_Bias_HA_S_SAV_UserArgs_MT96x96x32_MI16x16x1_SN_LDSB0_AFC1_AFEM1_AFEM'}
+   {'library': 'cublaslt', 'active': '_BlasBackend.Cublaslt', 'shape': 'small batch M=16', 'ms': 0.1142, 'tflops': 4.7011, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_Bias_HA_S_SAV_UserArgs_MT96x96x32_MI16x16x1_SN_LDSB0_AFC1_AFEM1_AFEM'}
+   {'library': 'cublaslt', 'active': '_BlasBackend.Cublaslt', 'shape': 'odd 4095 fp16', 'ms': 5.3806, 'tflops': 25.5246, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_Bias_HA_S_SAV_UserArgs_MT96x96x32_MI16x16x1_SN_LDSB0_AFC1_AFEM1_AFEM'}
+   {'library': 'cublaslt', 'active': '_BlasBackend.Cublaslt', 'shape': 'long K (split-K) 256x256x65536', 'ms': 0.8573, 'tflops': 10.0201, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_Bias_HA_S_SAV_UserArgs_MT64x32x64_MI16x16x1_SN_LDSB0_AFC1_AFEM1_AFEM'}
+   {'library': 'cublaslt', 'active': '_BlasBackend.Cublaslt', 'shape': 'MLP up-proj 8192x4096x1024', 'ms': 1.9994, 'tflops': 34.3701, 'kernel': 'Cijk_Ailk_Bljk_HHS_BH_Bias_HA_S_SAV_UserArgs_MT96x96x32_MI16x16x1_SN_LDSB0_AFC1_AFEM1_AFEM'}
+   {'library': 'ck', 'note': 'unavailable: Cannot set preferred blas backend to CK since following conditions are not true: architecture supported for'}USDT:2026-11-27 13:19:48 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:48 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:48 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:48 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:19:49 13645:13645 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:49 13645:13645 SyncActivityProfilerHandler.cpp:46] profiler_stop
+
+
+== C_triton_vs_blas (hip) ==
+   {'shape': 'square 4096 fp16', 'blas_ms': 3.2569, 'triton_ms': 4.017, 'triton_vs_blas': 0.8108, 'blas_tflops': 42.199, 'triton_tflops': 34.2144, 'allclose': True, 'triton_config': 'BLOCK_M: 128, BLOCK_N: 128, BLOCK_K: 32, GROUP_M: 8, num_warps: 4, num_ctas: 1, num_stages: 3, maxnreg: None'}
+   {'shape': 'decode GEMV M=1', 'blas_ms': 0.0822, 'triton_ms': 0.095, 'triton_vs_blas': 0.865, 'blas_tflops': 0.4084, 'triton_tflops': 0.3533, 'allclose': True, 'triton_config': 'BLOCK_M: 16, BLOCK_N: 128, BLOCK_K: 64, GROUP_M: 1, num_warps: 4, num_ctas: 1, num_stages: 2, maxnreg: None'}
+   {'shape': 'small batch M=16', 'blas_ms': 0.0812, 'triton_ms': 0.0945, 'triton_vs_blas': 0.8595, 'blas_tflops': 6.6084, 'triton_tflops': 5.6799, 'allclose': True, 'triton_config': 'BLOCK_M: 16, BLOCK_N: 128, BLOCK_K: 64, GROUP_M: 1, num_warps: 4, num_ctas: 1, num_stages: 2, maxnreg: None'}
+   {'shape': 'odd 4095 fp16', 'blas_ms': 4.4418, 'triton_ms': 5.3959, 'triton_vs_blas': 0.8232, 'blas_tflops': 30.9196, 'triton_tflops': 25.4523, 'allclose': True, 'triton_config': 'BLOCK_M: 64, BLOCK_N: 128, BLOCK_K: 32, GROUP_M: 8, num_warps: 4, num_ctas: 1, num_stages: 3, maxnreg: None'}
+   {'shape': 'long K (split-K) 256x256x65536', 'blas_ms': 0.8763, 'triton_ms': 1.1075, 'triton_vs_blas': 0.7913, 'blas_tflops': 9.802, 'triton_tflops': 7.7561, 'allclose': True, 'triton_config': 'BLOCK_M: 64, BLOCK_N: 64, BLOCK_K: 64, GROUP_M: 8, num_warps: 4, num_ctas: 1, num_stages: 2, maxnreg: None'}
+   {'shape': 'MLP up-proj 8192x4096x1024', 'blas_ms': 1.6455, 'triton_ms': 1.9323, 'triton_vs_blas': 0.8516, 'blas_tflops': 41.7627, 'triton_tflops': 35.5633, 'allclose': True, 'triton_config': 'BLOCK_M: 128, BLOCK_N: 128, BLOCK_K: 32, GROUP_M: 8, num_warps: 4, num_ctas: 1, num_stages: 3, maxnreg: None'}
+
+== D_fused_epilogue (hip) ==
+   {'variant': 'eager: cuBLAS/hipBLAS GEMM + GELU kernel', 'ms': 2.868, 'tflops': 23.9606, 'allclose': True, 'kernels': ['Cijk_Alik_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_AC', 'void at::native::vectorized_elementwise_kernel<8, at::native::GeluCUDA', 'void at::native::elementwise_kernel_manual_unroll<128, 8, at::native::']}
+   {'variant': 'Triton GEMM with fused bias+GELU', 'ms': 2.9449, 'tflops': 23.3354, 'allclose': True, 'kernels': ['_matmul_kernel.kd']}
+   {'variant': 'torch.compile default', 'ms': 2.8565, 'tflops': 24.0576, 'allclose': True, 'kernels': ['Cijk_Alik_Bljk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_AC', 'triton_poi_fused_gelu_0.kd', 'void at::native::elementwise_kernel_manual_unroll<128, 8, at::native::']}
+
+== E_max_autotune (hip) ==
+   {'variant': 'torch.compile max-autotune', 'ms': 1.8698, 'tflops': 36.7517, 'kernels': ['triton_tem_fused_addmm_gelu_t_0.kd']}
+   {'autotune_table': []}
+
+== F_tunableop (hip) ==
+   {'shape': 'square 4096 fp16', 'default_ms': 3.2577, 'tunableop_ms': 3.9538, 'speedup': 0.8239}
+   {'shape': 'decode GEMV M=1', 'default_ms': 0.0918, 'tunableop_ms': 0.045, 'speedup': 2.0404}
+   {'shape': 'small batch M=16', 'default_ms': 0.0819, 'tunableop_ms': 0.0452, 'speedup': 1.8123}
+   {'shape': 'long K (split-K) 256x256x65536', 'default_ms': 0.8237, 'tunableop_ms': 0.3873, 'speedup': 2.127}
+   {'shape': 'MLP up-proj 8192x4096x1024', 'default_ms': 1.474, 'tunableop_ms': 1.7333, 'speedup': 0.8504}
+   {'tuned_solutions': ['GemmTunableOp_Half_NN, nn_256_256_65536_ld_256_65536_256, Gemm_Hipblaslt_2429, 0.37315933406353', 'GemmTunableOp_Half_NN, nn_4096_16_4096_ld_4096_4096_4096, Gemm_Hipblaslt_2416, 0.04816566693286102', 'GemmTunableOp_Half_NN, nn_4096_1_4096_ld_4096_4096_4096, Gemm_Hipblaslt_2416, 0.049092433477441466', 'GemmTunableOp_Half_NN, nn_4096_8192_1024_ld_4096_1024_4096, Default, 1.6053952543359054', 'GemmTunableOp_Half_NN, nn_4096_4096_4096_ld_4096_4096_4096, Default, 3.212880492210388']}
+saved /home/azureuser/gpu/results/hip_v710/e04_blas.json

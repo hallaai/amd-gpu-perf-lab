@@ -1,0 +1,9 @@
+"Name","Calls","TotalDurationNs","AverageNs","Percentage","MinNs","MaxNs","StdDev"
+"k1_naive(int, int, int, float const*, float const*, float*)",11,348220659,31656423.545455,38.18,30691838,39811898,2706209.349808
+"k2_coalesced(int, int, int, float const*, float const*, float*)",11,332809515,30255410.454545,36.49,30191101,30594113,113148.616556
+"void k3_smem_tiled<32>(int, int, int, float const*, float const*, float*)",11,97894785,8899525.909091,10.73,8722710,9153114,171986.607127
+"void k4_1d_blocktile<64, 64, 8, 8>(int, int, int, float const*, float const*, float*)",11,53099523,4827229.363636,5.82,4725597,4921927,58180.299869
+"Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_AMAS0_BL1_BS1_EPS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_ISA1101_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LRVW1_MIAV0_MMFGLC_NLCA1_NLCB1_PGR1_PLR1_SIA1_SS0_SU32_SUM0_SUS256_SVW4_TT4_8_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW1_VSn1_VW1_VWB1_WSGRA0_WSGRB0_WS64_WG16_16_1_WGM8",12,25827315,2152276.250000,2.83,1859175,3611489,466483.248498
+"void k5_2d_blocktile<128, 128, 8, 8, 8>(int, int, int, float const*, float const*, float*)",11,25067908,2278900.727273,2.75,2171101,2361023,61083.022019
+"void k6_vectorized<128, 128, 8, 8, 8>(int, int, int, float const*, float const*, float*)",11,18941915,1721992.272727,2.08,1598093,1891056,96194.635992
+"__amd_rocclr_fillBufferUnAligned",14,10185321,727522.928571,1.12,19040,1773383,741001.636690

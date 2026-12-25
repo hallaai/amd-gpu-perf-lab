@@ -1,0 +1,143 @@
+{
+  "device": {
+    "backend": "hip",
+    "device": "AMD Radeon Pro V710 MxGPU",
+    "gpu": "V710",
+    "arch": "gfx1101",
+    "sm_or_cu_count": 27,
+    "memory_gb": 27.0,
+    "torch": "2.14.1+rocm7.2",
+    "gpu_runtime": "7.2.53211",
+    "triton": "3.8.0"
+  },
+  "results": {
+    "softmax": [
+      {
+        "op": "softmax 8192x1024",
+        "variant": "torch.softmax",
+        "ms": 0.10946099832654,
+        "gbps": 306.5423531028071,
+        "pct_peak_bw": 68.42463238901944,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x1024",
+        "variant": "naive torch (5 ops)",
+        "ms": 0.2504419982433319,
+        "gbps": 133.98085079723003,
+        "pct_peak_bw": 29.90643991009599,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x1024",
+        "variant": "Triton fused",
+        "ms": 0.086581502109766,
+        "gbps": 387.5473534457796,
+        "pct_peak_bw": 86.50610567986152,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x1024",
+        "variant": "torch.compile(naive)",
+        "ms": 0.08504150062799454,
+        "gbps": 394.56537987000576,
+        "pct_peak_bw": 88.07262943526915,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x4096",
+        "variant": "torch.softmax",
+        "ms": 0.3287629932165146,
+        "gbps": 408.2507179012322,
+        "pct_peak_bw": 91.1273923886679,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x4096",
+        "variant": "naive torch (5 ops)",
+        "ms": 1.5110154747962952,
+        "gbps": 88.82617699073818,
+        "pct_peak_bw": 19.82727164971834,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x4096",
+        "variant": "Triton fused",
+        "ms": 0.3271229863166809,
+        "gbps": 410.29745268364184,
+        "pct_peak_bw": 91.58425283117005,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x4096",
+        "variant": "torch.compile(naive)",
+        "ms": 0.40840399265289307,
+        "gbps": 328.6396078749237,
+        "pct_peak_bw": 73.35705532922404,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x16384",
+        "variant": "torch.softmax",
+        "ms": 1.5189549922943115,
+        "gbps": 353.4475443469732,
+        "pct_peak_bw": 78.89454114887793,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x16384",
+        "variant": "naive torch (5 ops)",
+        "ms": 6.170728445053101,
+        "gbps": 87.00284201136647,
+        "pct_peak_bw": 19.420277234680015,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x16384",
+        "variant": "Triton fused",
+        "ms": 1.4974154829978943,
+        "gbps": 358.5316955085571,
+        "pct_peak_bw": 80.02939631887435,
+        "allclose": true
+      },
+      {
+        "op": "softmax 8192x16384",
+        "variant": "torch.compile(naive)",
+        "ms": 1.9095810055732727,
+        "gbps": 281.14592176665826,
+        "pct_peak_bw": 62.755786108629074,
+        "allclose": true
+      }
+    ],
+    "embedding_bag": [
+      {
+        "op": "embedding bag 2048x64 from 200k x 128",
+        "variant": "Embedding + masked mean",
+        "fwd_ms": 0.9383099973201752,
+        "fwd_bwd_ms": 3.7594645023345947,
+        "allclose_out_and_grad": true
+      },
+      {
+        "op": "embedding bag 2048x64 from 200k x 128",
+        "variant": "nn.EmbeddingBag",
+        "fwd_ms": 0.20628199726343155,
+        "fwd_bwd_ms": 2.157018542289734,
+        "allclose_out_and_grad": true
+      },
+      {
+        "op": "embedding bag 2048x64 from 200k x 128",
+        "variant": "Triton fused bag",
+        "fwd_ms": 0.04094099998474121,
+        "fwd_bwd_ms": 1.2086130380630493,
+        "allclose_out_and_grad": true
+      },
+      {
+        "op": "embedding bag 2048x64 from 200k x 128",
+        "variant": "torch.compile(masked mean)",
+        "fwd_ms": 0.07162100076675415,
+        "fwd_bwd_ms": 0.8541090190410614,
+        "allclose_out_and_grad": true
+      }
+    ]
+  }
+}

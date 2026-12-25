@@ -1,0 +1,10 @@
+Validator,PT_VERSION,2.14.1
+Validator,HIP_VERSION,702
+Validator,HIPBLASLT_VERSION,100202-dabb6df2b9
+Validator,GCN_ARCH_NAME,gfx1101
+Validator,ROCBLAS_VERSION,5.2.0.dabb6df2b9
+GemmTunableOp_Half_NN,nn_4096_4096_4096_ld_4096_4096_4096,Default,3.21288
+GemmTunableOp_Half_NN,nn_4096_1_4096_ld_4096_4096_4096,Gemm_Hipblaslt_2416,0.0490924
+GemmTunableOp_Half_NN,nn_4096_16_4096_ld_4096_4096_4096,Gemm_Hipblaslt_2416,0.0481657
+GemmTunableOp_Half_NN,nn_256_256_65536_ld_256_65536_256,Gemm_Hipblaslt_2429,0.373159
+GemmTunableOp_Half_NN,nn_4096_8192_1024_ld_4096_1024_4096,Default,1.6054

@@ -1,0 +1,18 @@
+USDT:2026-11-27 13:39:47 16784:16784 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:39:47 16784:16784 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:39:47 16784:16784 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:39:47 16784:16784 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 13:39:48 16784:16784 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:39:48 16784:16784 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+variant                           ms     kernels  useful_gbps  pct_peak_bw
+--------------------------------  -----  -------  -----------  -----------
+eager torch (3 kernels)           5.428  3        148.353      33.114     
+Triton fused (hand-written)       2.343  1        343.768      76.734     
+torch.compile (generated Triton)  2.291  1        351.566      78.474     
+add (Triton, tutorial example)      2.341                                   
+  eager torch (3 kernels): ['void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>) [clone .kd]', 'void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>) [clone .kd]', 'void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>) [clone .kd]']
+  Triton fused (hand-written): ['fused_scale_bias_relu_kernel.kd']
+  torch.compile (generated Triton): ['triton_poi_fused_add_mul_relu_0.kd']
+generated code saved to /home/azureuser/gpu/results/hip_v710/e03_inductor_output_code.txt (139 lines)
+saved /home/azureuser/gpu/results/hip_v710/e03_fusion.json

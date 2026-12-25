@@ -1,0 +1,12 @@
+backend=hip arch=gfx1101
+total 668
+drwxrwxr-x 3 azureuser azureuser   4096 Nov 27 14:03 .
+drwxrwxr-x 3 azureuser azureuser   4096 Nov 27 12:46 ..
+-rwxrwxr-x 1 azureuser azureuser  57960 Nov 27 14:03 bandwidth
+-rwxrwxr-x 1 azureuser azureuser  48016 Nov 27 14:03 blaslt_search
+drwxrwxr-x 2 azureuser azureuser   4096 Nov 27 14:03 isa
+-rwxrwxr-x 1 azureuser azureuser  91216 Nov 27 14:03 matmul
+-rwxrwxr-x 1 azureuser azureuser 176608 Nov 27 14:03 reduction
+-rwxrwxr-x 1 azureuser azureuser 183032 Nov 27 14:03 reduction_w64
+-rwxrwxr-x 1 azureuser azureuser  48616 Nov 27 14:03 wavefront
+-rwxrwxr-x 1 azureuser azureuser  50152 Nov 27 14:03 wavefront_w64

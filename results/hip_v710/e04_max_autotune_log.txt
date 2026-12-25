@@ -1,0 +1,3 @@
+RESULT_JSON {"variant": "torch.compile max-autotune", "ms": 1.8698315024375916, "tflops": 36.75169481657271, "kernels": ["triton_tem_fused_addmm_gelu_t_0.kd"]}
+USDT:2026-11-27 13:19:53 13683:13683 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:19:53 13683:13683 SyncActivityProfilerHandler.cpp:46] profiler_stop

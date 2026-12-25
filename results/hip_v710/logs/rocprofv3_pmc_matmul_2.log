@@ -1,0 +1,30 @@
+W1127 13:21:25.065308   14657 controller.cpp:92] Agent 1 (renderD128) has power_dpm_force_performance_level='auto'. Set it to 'profile_standard' (e.g. via rocm-smi) for stable GPU counter collection. Please refer to the rocprofv3 documentation, 'Setting GPU performance level for PMC profiling' section, for more information.
+W1127 13:21:25.065650   14657 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.197545 sec
+W1127 13:21:25.077078   14657 simple_timer.cpp:55] [rocprofv3] 'labs/bin/hip/matmul 1024' ::     0.000000 sec
+W1127 13:21:25.085231   14657 tool.cpp:3776] HSA version 1.21.0 initialized (instance=0)
+W1127 13:21:25.105680   14657 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 107892724498320; priority and CU mask from the descriptor are not preserved
+W1127 13:21:25.408958   14657 simple_timer.cpp:55] [rocprofv3] 'labs/bin/hip/matmul 1024' ::     0.331879 sec
+E1127 13:21:25.425464   14657 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_pmc_matmul_2/gpu-v710/14657_counter_collection.csv
+E1127 13:21:25.431942   14657 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_pmc_matmul_2/gpu-v710/14657_agent_info.csv
+W1127 13:21:25.433809   14657 simple_timer.cpp:55] [rocprofv3] output generation ::     0.024444 sec
+W1127 13:21:25.433859   14657 simple_timer.cpp:55] [rocprofv3] tool finalization ::     0.024496 sec
+W1127 13:21:25.433991   14660 tool.cpp:4682] [PPID=14656][PID=14657][TID=14660][signal_finalization_worker] rocprofv3 finalizing after signal 0...
+backend=HIP device="AMD Radeon Pro V710 MxGPU" SMs/CUs=27 warp=32 clock=2585MHz peak_dram(clock-derived, unreliable on AMD)=56GB/s smem/block=64KB regs/block=196608
+
+[lab03] M=N=K=1024  (2.1 GFLOP per GEMM)
+  blas vs CPU (64 sampled entries): max abs err 1.64e-05
+  k1_naive                         4.059 ms      529.1 GFLOP/s      3.1 GB/s  err=2.08e-06  OK
+RESULT {"lab":"matmul","variant":"k1_naive","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":4.05876,"gflops":529.10,"gbps":3.10,"peak_gbps":56.0,"max_err":2.081e-06,"ok":true,"size":1024}
+  k2_coalesced                     3.890 ms      552.0 GFLOP/s      3.2 GB/s  err=2.08e-06  OK
+RESULT {"lab":"matmul","variant":"k2_coalesced","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":3.89005,"gflops":552.04,"gbps":3.23,"peak_gbps":56.0,"max_err":2.081e-06,"ok":true,"size":1024}
+  k3_smem_tiled                    1.421 ms     1510.7 GFLOP/s      8.9 GB/s  err=2.08e-06  OK
+RESULT {"lab":"matmul","variant":"k3_smem_tiled","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":1.42148,"gflops":1510.74,"gbps":8.85,"peak_gbps":56.0,"max_err":2.081e-06,"ok":true,"size":1024}
+  k4_1d_blocktile                  0.854 ms     2515.0 GFLOP/s     14.7 GB/s  err=2.08e-06  OK
+RESULT {"lab":"matmul","variant":"k4_1d_blocktile","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":0.85388,"gflops":2514.98,"gbps":14.74,"peak_gbps":56.0,"max_err":2.081e-06,"ok":true,"size":1024}
+  k5_2d_blocktile                  0.627 ms     3422.6 GFLOP/s     20.1 GB/s  err=2.08e-06  OK
+RESULT {"lab":"matmul","variant":"k5_2d_blocktile","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":0.62744,"gflops":3422.62,"gbps":20.05,"peak_gbps":56.0,"max_err":2.081e-06,"ok":true,"size":1024}
+  k6_vectorized                    0.371 ms     5784.6 GFLOP/s     33.9 GB/s  err=2.08e-06  OK
+RESULT {"lab":"matmul","variant":"k6_vectorized","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":0.37124,"gflops":5784.64,"gbps":33.89,"peak_gbps":56.0,"max_err":2.081e-06,"ok":true,"size":1024}
+  blas_sgemm                       0.368 ms     5830.0 GFLOP/s     34.2 GB/s  err=0.00e+00  OK
+RESULT {"lab":"matmul","variant":"blas_sgemm","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","ms":0.36835,"gflops":5830.02,"gbps":34.16,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"size":1024}
+  (FP16 matrix-core variants skipped on HIP: see docs for rocWMMA / MFMA)

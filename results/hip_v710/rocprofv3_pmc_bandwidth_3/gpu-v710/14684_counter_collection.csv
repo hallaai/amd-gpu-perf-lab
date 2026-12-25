@@ -1,0 +1,441 @@
+"Correlation_Id","Dispatch_Id","Agent_Id","Queue_Id","Process_Id","Thread_Id","Grid_Size","Kernel_Id","Kernel_Name","Workgroup_Size","LDS_Block_Size","Scratch_Size","VGPR_Count","Accum_VGPR_Count","SGPR_Count","Counter_Name","Counter_Value","Start_Timestamp","End_Timestamp"
+1,1,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_HIT",4194578.000000,2707285065935,2707286518226
+1,1,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_MISS",4194889.000000,2707285065935,2707286518226
+2,2,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097235.000000,2707287088789,2707288703440
+2,2,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194613.000000,2707287088789,2707288703440
+3,3,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707288986802,2707290473573
+3,3,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707288986802,2707290473573
+4,4,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707290874136,2707292360987
+4,4,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707290874136,2707292360987
+5,5,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",109.000000,2707292780750,2707294288761
+5,5,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194309.000000,2707292780750,2707294288761
+6,6,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707294642083,2707296049374
+6,6,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707294642083,2707296049374
+7,7,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707296285445,2707297791856
+7,7,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707296285445,2707297791856
+8,8,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707298140219,2707299546829
+8,8,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707298140219,2707299546829
+9,9,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707299783321,2707301291572
+9,9,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707299783321,2707301291572
+10,10,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707301649574,2707303056944
+10,10,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707301649574,2707303056944
+11,11,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707303295376,2707304800387
+11,11,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707303295376,2707304800387
+12,12,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707305136469,2707306544520
+12,12,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707305136469,2707306544520
+13,13,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707307029943,2707308536074
+13,13,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707307029943,2707308536074
+14,14,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707308869596,2707310277167
+14,14,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707308869596,2707310277167
+15,15,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707310513558,2707312022809
+15,15,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707310513558,2707312022809
+16,16,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707312401452,2707313808862
+16,16,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707312401452,2707313808862
+17,17,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707314042144,2707315547795
+17,17,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707314042144,2707315547795
+18,18,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707315907877,2707317315528
+18,18,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707315907877,2707317315528
+19,19,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707317783571,2707319291622
+19,19,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707317783571,2707319291622
+20,20,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707319641385,2707321047995
+20,20,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707319641385,2707321047995
+21,21,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707321281246,2707322786377
+21,21,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707321281246,2707322786377
+22,22,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707323138420,2707324545990
+22,22,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707323138420,2707324545990
+23,23,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707325037744,2707326543075
+23,23,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707325037744,2707326543075
+24,24,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707326907877,2707328315767
+24,24,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707326907877,2707328315767
+25,25,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707328778181,2707330282472
+25,25,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707328778181,2707330282472
+26,26,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707330637274,2707332045444
+26,26,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707330637274,2707332045444
+27,27,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707332277196,2707333783967
+27,27,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707332277196,2707333783967
+28,28,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707334136850,2707335544460
+28,28,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707334136850,2707335544460
+29,29,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707336031513,2707337539604
+29,29,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707336031513,2707337539604
+30,30,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707337911567,2707339319337
+30,30,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707337911567,2707339319337
+31,31,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707339779100,2707341284311
+31,31,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707339779100,2707341284311
+32,32,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707341640234,2707343048604
+32,32,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707341640234,2707343048604
+33,33,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707343282916,2707344790807
+33,33,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707343282916,2707344790807
+34,34,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707345136649,2707346543979
+34,34,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707345136649,2707346543979
+35,35,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707346777281,2707348283572
+35,35,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707346777281,2707348283572
+36,36,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707348641956,2707350048847
+36,36,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707348641956,2707350048847
+37,37,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707350652321,2707352159812
+37,37,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707350652321,2707352159812
+38,38,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707352546095,2707353953906
+38,38,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707352546095,2707353953906
+39,39,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707354395760,2707355902292
+39,39,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707354395760,2707355902292
+40,40,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707356286095,2707357693586
+40,40,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707356286095,2707357693586
+41,41,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707358137799,2707359643411
+41,41,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707358137799,2707359643411
+42,42,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707360028414,2707361436425
+42,42,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707360028414,2707361436425
+43,43,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707361873349,2707363378840
+43,43,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707361873349,2707363378840
+44,44,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707363764203,2707365172734
+44,44,"Agent 1",2,14684,14684,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707363764203,2707365172734
+45,45,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_HIT",4194418.000000,2707411582818,2707412915268
+45,45,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_MISS",4194651.000000,2707411582818,2707412915268
+46,46,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097235.000000,2707413404708,2707415851712
+46,46,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194574.000000,2707413404708,2707415851712
+47,47,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707416637633,2707418878477
+47,47,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707416637633,2707418878477
+48,48,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707419302878,2707421510002
+48,48,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707419302878,2707421510002
+49,49,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707421907022,2707423421905
+49,49,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707421907022,2707423421905
+50,50,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707423771706,2707425809189
+50,50,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707423771706,2707425809189
+51,51,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707426137530,2707427652413
+51,51,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707426137530,2707427652413
+52,52,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707428031213,2707430048737
+52,52,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707428031213,2707430048737
+53,53,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707430395588,2707431906670
+53,53,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707430395588,2707431906670
+54,54,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707432291911,2707434327435
+54,54,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707432291911,2707434327435
+55,55,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707434650005,2707436164688
+55,55,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707434650005,2707436164688
+56,56,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707436544449,2707438560932
+56,56,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707436544449,2707438560932
+57,57,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707438907673,2707440419156
+57,57,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707438907673,2707440419156
+58,58,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707440772316,2707442785000
+58,58,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707440772316,2707442785000
+59,59,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707443136400,2707444647603
+59,59,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707443136400,2707444647603
+60,60,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707445026404,2707446996207
+60,60,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707445026404,2707446996207
+61,61,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707447393368,2707448903131
+61,61,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707447393368,2707448903131
+62,62,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707449287572,2707451336935
+62,62,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707449287572,2707451336935
+63,63,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707451649016,2707453164379
+63,63,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707451649016,2707453164379
+64,64,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707453541299,2707455565503
+64,64,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707453541299,2707455565503
+65,65,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707455906683,2707457420806
+65,65,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707455906683,2707457420806
+66,66,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707457775927,2707459807730
+66,66,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707457775927,2707459807730
+67,67,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707460137451,2707461651374
+67,67,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707460137451,2707461651374
+68,68,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707462028174,2707464013658
+68,68,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707462028174,2707464013658
+69,69,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707464398909,2707465911471
+69,69,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707464398909,2707465911471
+70,70,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707466296512,2707468315876
+70,70,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707466296512,2707468315876
+71,71,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707468656726,2707470168169
+71,71,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707468656726,2707470168169
+72,72,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707470550210,2707472520653
+72,72,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707470550210,2707472520653
+73,73,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707472908674,2707474420957
+73,73,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707472908674,2707474420957
+74,74,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707474771597,2707476822641
+74,74,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707474771597,2707476822641
+75,75,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707477135812,2707478651854
+75,75,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707477135812,2707478651854
+76,76,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707479040857,2707481072073
+76,76,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707479040857,2707481072073
+77,77,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707481678346,2707483192318
+77,77,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707481678346,2707483192318
+78,78,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707483581281,2707485575416
+78,78,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707483581281,2707485575416
+79,79,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707485991950,2707487508041
+79,79,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707485991950,2707487508041
+80,80,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707487888444,2707489875660
+80,80,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707487888444,2707489875660
+81,81,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707490300773,2707491813425
+81,81,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707490300773,2707491813425
+82,82,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707492137027,2707494132922
+82,82,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707492137027,2707494132922
+83,83,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707494559036,2707496072727
+83,83,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707494559036,2707496072727
+84,84,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707496407210,2707498400945
+84,84,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707496407210,2707498400945
+85,85,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707498826129,2707500339020
+85,85,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707498826129,2707500339020
+86,86,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707500721943,2707502720159
+86,86,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707500721943,2707502720159
+87,87,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707503137822,2707504652114
+87,87,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707503137822,2707504652114
+88,88,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_HIT",2097157.000000,2707505030237,2707507012492
+88,88,"Agent 1",2,14684,14684,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"GL2C_MISS",4194305.000000,2707505030237,2707507012492
+89,89,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_HIT",4194314.000000,2707551844617,2707553181272
+89,89,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_MISS",4194643.000000,2707551844617,2707553181272
+90,90,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097261.000000,2707554128842,2707555903023
+90,90,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194588.000000,2707554128842,2707555903023
+91,91,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707556291547,2707557896166
+91,91,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707556291547,2707557896166
+92,92,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707558139289,2707559745948
+92,92,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707558139289,2707559745948
+93,93,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707560034321,2707561545459
+93,93,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707560034321,2707561545459
+94,94,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707561913103,2707563423201
+94,94,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707561913103,2707563423201
+95,95,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707563789355,2707565300532
+95,95,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707563789355,2707565300532
+96,96,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707565641936,2707567153234
+96,96,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707565641936,2707567153234
+97,97,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707567541739,2707569055676
+97,97,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707567541739,2707569055676
+98,98,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707569397320,2707570907178
+98,98,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707569397320,2707570907178
+99,99,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707571297822,2707572809280
+99,99,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707571297822,2707572809280
+100,100,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707573140844,2707574652741
+100,100,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707573140844,2707574652741
+101,101,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707575039046,2707576550664
+101,101,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707575039046,2707576550664
+102,102,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707576911788,2707578425925
+102,102,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707576911788,2707578425925
+103,103,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707578791140,2707580301477
+103,103,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707578791140,2707580301477
+104,104,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707580644041,2707582156819
+104,104,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707580644041,2707582156819
+105,105,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707582539953,2707584051691
+105,105,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707582539953,2707584051691
+106,106,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707584396735,2707585913153
+106,106,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707584396735,2707585913153
+107,107,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707586299937,2707587813635
+107,107,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707586299937,2707587813635
+108,108,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707588141239,2707589650696
+108,108,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707588141239,2707589650696
+109,109,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707590037721,2707591550138
+109,109,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707590037721,2707591550138
+110,110,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707591909423,2707593420360
+110,110,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707591909423,2707593420360
+111,111,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707593783724,2707595296342
+111,111,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707593783724,2707595296342
+112,112,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707595641506,2707597154364
+112,112,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707595641506,2707597154364
+113,113,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707597536998,2707599048016
+113,113,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707597536998,2707599048016
+114,114,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707599394580,2707600893277
+114,114,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707599394580,2707600893277
+115,115,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707601295052,2707602805670
+115,115,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707601295052,2707602805670
+116,116,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707603138273,2707604647891
+116,116,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707603138273,2707604647891
+117,117,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707605032646,2707606543703
+117,117,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707605032646,2707606543703
+118,118,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707606909467,2707608422285
+118,118,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707606909467,2707608422285
+119,119,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707608779759,2707610291257
+119,119,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707608779759,2707610291257
+120,120,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707610643861,2707612155399
+120,120,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707610643861,2707612155399
+121,121,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707612542513,2707614055051
+121,121,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707612542513,2707614055051
+122,122,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707614395335,2707615903992
+122,122,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707614395335,2707615903992
+123,123,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707616292484,2707617806457
+123,123,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707616292484,2707617806457
+124,124,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707618476821,2707619987794
+124,124,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707618476821,2707619987794
+125,125,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707620377507,2707621889840
+125,125,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707620377507,2707621889840
+126,126,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707622274363,2707623785816
+126,126,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707622274363,2707623785816
+127,127,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707624143319,2707625656291
+127,127,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707624143319,2707625656291
+128,128,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707626041094,2707627553147
+128,128,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707626041094,2707627553147
+129,129,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707627909920,2707629420053
+129,129,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707627909920,2707629420053
+130,130,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707629775976,2707631285948
+130,130,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707629775976,2707631285948
+131,131,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2707631643121,2707633153774
+131,131,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707631643121,2707633153774
+132,132,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2707633536577,2707635048230
+132,132,"Agent 1",2,14684,14684,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2707633536577,2707635048230
+133,133,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_HIT",4194314.000000,2708098069110,2708099403164
+133,133,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_MISS",4194639.000000,2708098069110,2708099403164
+134,134,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",13545280.000000,2708100304852,2708106679759
+134,134,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",55595393.000000,2708100304852,2708106679759
+135,135,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12634877.000000,2708107139764,2708112937865
+135,135,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56493287.000000,2708107139764,2708112937865
+136,136,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12509041.000000,2708113398190,2708119412653
+136,136,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56435451.000000,2708113398190,2708119412653
+137,137,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708119915678,2708121317933
+137,137,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708119915678,2708121317933
+138,138,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11064653.000000,2708121778578,2708129780462
+138,138,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",58158442.000000,2708121778578,2708129780462
+139,139,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708130144956,2708131570771
+139,139,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708130144956,2708131570771
+140,140,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",10488625.000000,2708132034416,2708138510844
+140,140,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57983626.000000,2708132034416,2708138510844
+141,141,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708138920988,2708140349963
+141,141,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708138920988,2708140349963
+142,142,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11711178.000000,2708140783008,2708146352626
+142,142,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57513312.000000,2708140783008,2708146352626
+143,143,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708146656579,2708148086955
+143,143,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708146656579,2708148086955
+144,144,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12423382.000000,2708148550719,2708154078618
+144,144,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56064480.000000,2708148550719,2708154078618
+145,145,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708154401231,2708155826606
+145,145,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708154401231,2708155826606
+146,146,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11975972.000000,2708156298171,2708161894510
+146,146,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57314031.000000,2708156298171,2708161894510
+147,147,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708162139240,2708163567094
+147,147,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708162139240,2708163567094
+148,148,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",10642799.000000,2708164367660,2708171032643
+148,148,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",58633867.000000,2708164367660,2708171032643
+149,149,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708171399646,2708172828460
+149,149,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708171399646,2708172828460
+150,150,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12020983.000000,2708173296984,2708179291000
+150,150,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56561868.000000,2708173296984,2708179291000
+151,151,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708179670004,2708181097137
+151,151,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708179670004,2708181097137
+152,152,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11801784.000000,2708181548181,2708188185404
+152,152,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57249721.000000,2708181548181,2708188185404
+153,153,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708188651818,2708190077951
+153,153,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708188651818,2708190077951
+154,154,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11318982.000000,2708190543236,2708196661173
+154,154,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57755914.000000,2708190543236,2708196661173
+155,155,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708196908345,2708198357199
+155,155,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708196908345,2708198357199
+156,156,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11422823.000000,2708198777563,2708205678987
+156,156,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57639714.000000,2708198777563,2708205678987
+157,157,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708205912750,2708207341843
+157,157,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708205912750,2708207341843
+158,158,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11843266.000000,2708207780207,2708213807984
+158,158,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57167504.000000,2708207780207,2708213807984
+159,159,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708214142147,2708215571560
+159,159,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708214142147,2708215571560
+160,160,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12059848.000000,2708216038005,2708223069790
+160,160,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56750244.000000,2708216038005,2708223069790
+161,161,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708223419604,2708224848537
+161,161,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708223419604,2708224848537
+162,162,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11923890.000000,2708225289515,2708232044795
+162,162,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57278765.000000,2708225289515,2708232044795
+163,163,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708232576155,2708234027235
+163,163,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708232576155,2708234027235
+164,164,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11698521.000000,2708234475555,2708242255955
+164,164,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57430518.000000,2708234475555,2708242255955
+165,165,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708242641125,2708244073805
+165,165,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708242641125,2708244073805
+166,166,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12445128.000000,2708244539285,2708250594166
+166,166,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57017718.000000,2708244539285,2708250594166
+167,167,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708250898916,2708252323636
+167,167,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708250898916,2708252323636
+168,168,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12566060.000000,2708252762876,2708258600596
+168,168,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56085997.000000,2708252762876,2708258600596
+169,169,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708258895916,2708260325916
+169,169,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708258895916,2708260325916
+170,170,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12203716.000000,2708260763596,2708266572317
+170,170,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56768627.000000,2708260763596,2708266572317
+171,171,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708266900197,2708268326997
+171,171,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708266900197,2708268326997
+172,172,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",12471580.000000,2708268760517,2708274345877
+172,172,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",56476681.000000,2708268760517,2708274345877
+173,173,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708274637187,2708276065187
+173,173,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708274637187,2708276065187
+174,174,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11690780.000000,2708276526747,2708282655348
+174,174,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57291587.000000,2708276526747,2708282655348
+175,175,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708282892928,2708284343648
+175,175,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708282892928,2708284343648
+176,176,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",11817677.000000,2708284758968,2708290659608
+176,176,"Agent 1",2,14684,14684,55296,21,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",57752687.000000,2708284758968,2708290659608
+177,177,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_HIT",4194314.000000,2708356068802,2708357406657
+177,177,"Agent 1",2,14684,14684,6912,3,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"GL2C_MISS",4194640.000000,2708356068802,2708357406657
+178,178,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097232.000000,2708358303186,2708360892655
+178,178,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291874.000000,2708358303186,2708360892655
+179,179,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708361398901,2708363762648
+179,179,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708361398901,2708363762648
+180,180,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708364058011,2708366421278
+180,180,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708364058011,2708366421278
+181,181,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708366654600,2708368120457
+181,181,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708366654600,2708368120457
+182,182,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708368549782,2708370869448
+182,182,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708368549782,2708370869448
+183,183,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708371143561,2708372608018
+183,183,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708371143561,2708372608018
+184,184,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708373037182,2708375353648
+184,184,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708373037182,2708375353648
+185,185,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708375654032,2708377122728
+185,185,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708375654032,2708377122728
+186,186,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708377547853,2708379865799
+186,186,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708377547853,2708379865799
+187,187,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708380140832,2708381609049
+187,187,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708380140832,2708381609049
+188,188,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708382035094,2708384354440
+188,188,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708382035094,2708384354440
+189,189,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708384654603,2708386119540
+189,189,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708384654603,2708386119540
+190,190,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708386545985,2708388866051
+190,190,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708386545985,2708388866051
+191,191,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708389143024,2708390607441
+191,191,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708389143024,2708390607441
+192,192,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708391039525,2708393360072
+192,192,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708391039525,2708393360072
+193,193,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708393660555,2708395126652
+193,193,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708393660555,2708395126652
+194,194,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708395559936,2708397879123
+194,194,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708395559936,2708397879123
+195,195,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708398141246,2708399609782
+195,195,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708398141246,2708399609782
+196,196,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708400034747,2708402354693
+196,196,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708400034747,2708402354693
+197,197,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708402662276,2708404129573
+197,197,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708402662276,2708404129573
+198,198,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708404560898,2708406880124
+198,198,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708404560898,2708406880124
+199,199,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708407141257,2708408607794
+199,199,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708407141257,2708408607794
+200,200,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708409035918,2708411357585
+200,200,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708409035918,2708411357585
+201,201,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708411659098,2708413125235
+201,201,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708411659098,2708413125235
+202,202,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708413556799,2708415879826
+202,202,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708413556799,2708415879826
+203,203,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708416141539,2708417607475
+203,203,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708416141539,2708417607475
+204,204,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708418040840,2708420360626
+204,204,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708418040840,2708420360626
+205,205,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708420654536,2708422121149
+205,205,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708420654536,2708422121149
+206,206,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708422895035,2708425212817
+206,206,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708422895035,2708425212817
+207,207,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708425557010,2708427025264
+207,207,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708425557010,2708427025264
+208,208,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708427398067,2708429718688
+208,208,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708427398067,2708429718688
+209,209,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708430055691,2708431521985
+209,209,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708430055691,2708431521985
+210,210,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708431906548,2708434226170
+210,210,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708431906548,2708434226170
+211,211,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708434551153,2708436016566
+211,211,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708434551153,2708436016566
+212,212,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708436396650,2708438714431
+212,212,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708436396650,2708438714431
+213,213,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708439055704,2708440523478
+213,213,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708439055704,2708440523478
+214,214,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708440904961,2708443223583
+214,214,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708440904961,2708443223583
+215,215,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708443552146,2708445021239
+215,215,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708443552146,2708445021239
+216,216,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708445399083,2708447715624
+216,216,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708445399083,2708447715624
+217,217,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708448055327,2708449520861
+217,217,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708448055327,2708449520861
+218,218,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708449906784,2708452226366
+218,218,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708449906784,2708452226366
+219,219,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_HIT",5.000000,2708452550949,2708454014562
+219,219,"Agent 1",2,14684,14684,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"GL2C_MISS",4194305.000000,2708452550949,2708454014562
+220,220,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_HIT",2097157.000000,2708454395206,2708456715267
+220,220,"Agent 1",2,14684,14684,55296,19,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"GL2C_MISS",6291457.000000,2708454395206,2708456715267

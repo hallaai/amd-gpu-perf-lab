@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Build outputs of the C++/HIP labs
+labs/**/build/
+labs/**/*.o
+labs/**/*.out
+labs/**/*.exe
+*.co
+*.hsaco
+
+# Local and secret files
+.env
+*.pem
+*.key
+id_*
+.vscode/
+.idea/
+.claude/
+
+# Scratch output of examples/torch_profiler.py
+trace.json
+
+# Lab binaries and downloaded data
+labs/bin/
+results/tinyshakespeare.txt
+*.tar

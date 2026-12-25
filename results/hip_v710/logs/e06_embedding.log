@@ -1,0 +1,34 @@
+USDT:2026-11-27 14:04:03 20199:20199 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:03 20199:20199 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:07 20199:20199 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:07 20199:20199 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:07 20199:20199 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:07 20199:20199 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:08 20199:20199 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:08 20199:20199 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:09 20199:20199 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:09 20199:20199 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:10 20199:20199 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:10 20199:20199 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:11 20199:20199 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:11 20199:20199 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+
+== embedding classifier ==
+  v0 notebook: DataLoader+collate, Embedding+mask-mean, .item()     22.45 ms/step        91,220/s  busy= 69.1%  kernels/step=    62  loss=0.1108
+  v1 data on GPU, no per-step sync                          9.65 ms/step       212,218/s  busy=100.0%  kernels/step=    63  loss=0.0794
+  v2 nn.EmbeddingBag (fused gather+mean)                    8.00 ms/step       256,128/s  busy=100.0%  kernels/step=    62  loss=0.0794
+  v2f nn.EmbeddingBag + fused Adam                          4.59 ms/step       446,317/s  busy=100.0%  kernels/step=    44  loss=0.0794
+  v3 EmbeddingBag sparse grads + SparseAdam                 7.31 ms/step       280,034/s  busy=100.0%  kernels/step=    90  loss=0.0963
+  v4 Triton fused bag fwd/bwd + fused Adam                  3.54 ms/step       578,303/s  busy=100.0%  kernels/step=    21  loss=0.0794
+  v5 torch.compile(mask-mean model) + fused Adam            3.25 ms/step       629,537/s  busy=100.0%  kernels/step=    23  loss=0.0794
+variant                                                        step_ms  items_per_s  gpu_busy_pct  kernels_per_step  peak_mem_mb  loss_end
+-------------------------------------------------------------  -------  -----------  ------------  ----------------  -----------  --------
+v0 notebook: DataLoader+collate, Embedding+mask-mean, .item()  22.451   91220        69.101        62.000            693.530      0.111   
+v1 data on GPU, no per-step sync                               9.650    212218       100.000       63.000            693.554      0.079   
+v2 nn.EmbeddingBag (fused gather+mean)                         7.996    256128       100.000       62.000            751.427      0.079   
+v2f nn.EmbeddingBag + fused Adam                               4.589    446317       100.000       44.000            628.576      0.079   
+v3 EmbeddingBag sparse grads + SparseAdam                      7.313    280034       100.000       89.667            562.489      0.096   
+v4 Triton fused bag fwd/bwd + fused Adam                       3.541    578303       100.000       21.000            546.998      0.079   
+v5 torch.compile(mask-mean model) + fused Adam                 3.253    629537       100.000       23.000            547.129      0.079   
+saved /home/azureuser/gpu/results/hip_v710/e06_training_embedding.json

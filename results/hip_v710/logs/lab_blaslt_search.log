@@ -1,0 +1,18 @@
+backend=HIP device="AMD Radeon Pro V710 MxGPU" SMs/CUs=27 warp=32 clock=2585MHz peak_dram(clock-derived, unreliable on AMD)=56GB/s smem/block=64KB regs/block=196608
+
+[lab05] hipBLASLt algorithm search, FP16 in/out, FP32 accumulate
+  4096x4096x4096     candidates=32  heuristic#0 3.871 ms (35.5 TFLOP/s)  best #0 3.871 ms (35.5)  worst 13.435 ms
+  4096x4096x4096                   3.871 ms    35503.1 GFLOP/s      0.0 GB/s  err=0.00e+00  OK
+RESULT {"lab":"blaslt_search","variant":"4096x4096x4096","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":3.87118,"gflops":35503.12,"gbps":0.00,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"shape":"4096x4096x4096","candidates":32,"heuristic0_ms":3.871180,"best_index":0,"worst_ms":13.434688}
+  1x4096x4096        candidates=32  heuristic#0 0.124 ms (0.3 TFLOP/s)  best #29 0.107 ms (0.3)  worst 0.255 ms
+  1x4096x4096                      0.107 ms      313.8 GFLOP/s      0.0 GB/s  err=0.00e+00  OK
+RESULT {"lab":"blaslt_search","variant":"1x4096x4096","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":0.10692,"gflops":313.83,"gbps":0.00,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"shape":"1x4096x4096","candidates":32,"heuristic0_ms":0.124240,"best_index":29,"worst_ms":0.255122}
+  16x4096x4096       candidates=32  heuristic#0 0.111 ms (4.8 TFLOP/s)  best #3 0.107 ms (5.0)  worst 0.251 ms
+  16x4096x4096                     0.107 ms     5028.7 GFLOP/s      0.0 GB/s  err=0.00e+00  OK
+RESULT {"lab":"blaslt_search","variant":"16x4096x4096","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":0.10676,"gflops":5028.72,"gbps":0.00,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"shape":"16x4096x4096","candidates":32,"heuristic0_ms":0.110961,"best_index":3,"worst_ms":0.250641}
+  4095x4095x4095     candidates=32  heuristic#0 4.080 ms (33.7 TFLOP/s)  best #0 4.080 ms (33.7)  worst 16.119 ms
+  4095x4095x4095                   4.080 ms    33661.4 GFLOP/s      0.0 GB/s  err=0.00e+00  OK
+RESULT {"lab":"blaslt_search","variant":"4095x4095x4095","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":4.07999,"gflops":33661.44,"gbps":0.00,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"shape":"4095x4095x4095","candidates":32,"heuristic0_ms":4.079989,"best_index":0,"worst_ms":16.119160}
+  256x256x65536      candidates=32  heuristic#0 0.968 ms (8.9 TFLOP/s)  best #25 0.338 ms (25.4)  worst 1.427 ms
+  256x256x65536                    0.338 ms    25419.8 GFLOP/s      0.0 GB/s  err=0.00e+00  OK
+RESULT {"lab":"blaslt_search","variant":"256x256x65536","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":0.33792,"gflops":25419.80,"gbps":0.00,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"shape":"256x256x65536","candidates":32,"heuristic0_ms":0.967728,"best_index":25,"worst_ms":1.426851}

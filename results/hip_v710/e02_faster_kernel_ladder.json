@@ -1,0 +1,124 @@
+{
+  "device": {
+    "backend": "hip",
+    "device": "AMD Radeon Pro V710 MxGPU",
+    "gpu": "V710",
+    "arch": "gfx1101",
+    "sm_or_cu_count": 27,
+    "memory_gb": 27.0,
+    "torch": "2.14.1+rocm7.2",
+    "gpu_runtime": "7.2.53211",
+    "triton": "3.8.0"
+  },
+  "results": [
+    {
+      "step": "1 fused op",
+      "variant": "attention textbook",
+      "ms_events": 6.563133716583252,
+      "ms_timer": 6.611835299986524,
+      "allclose": null
+    },
+    {
+      "step": "1 fused op",
+      "variant": "F.scaled_dot_product_attention",
+      "ms_events": 15.46054458618164,
+      "ms_timer": 15.51509344999431,
+      "allclose": true
+    },
+    {
+      "step": "1 fused op",
+      "variant": "SDPA + TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1",
+      "ms_events": 0.6505670249462128,
+      "ms_timer": null,
+      "allclose": null,
+      "kernels": [
+        "attn_fwd.kd",
+        "void at::native::vectorized_elementwise_kernel<4, at::native"
+      ]
+    },
+    {
+      "step": "2 autotune",
+      "variant": "conv3x3 cudnn.benchmark=False",
+      "ms_events": 0.2143004983663559,
+      "ms_timer": 0.23139510300006805,
+      "allclose": true
+    },
+    {
+      "step": "2 autotune",
+      "variant": "conv3x3 cudnn.benchmark=True",
+      "ms_events": 0.2182610034942627,
+      "ms_timer": 0.23284242199997607,
+      "allclose": true
+    },
+    {
+      "step": "3 precision",
+      "variant": "matmul fp32",
+      "ms_events": 17.694024085998535,
+      "ms_timer": 17.46575740003209,
+      "allclose": true,
+      "tflops": 7.767535118297758
+    },
+    {
+      "step": "3 precision",
+      "variant": "matmul fp32 allow_tf32=True",
+      "ms_events": 18.031291961669922,
+      "ms_timer": 17.3908346999724,
+      "allclose": true,
+      "tflops": 7.622246579122633
+    },
+    {
+      "step": "3 precision",
+      "variant": "matmul fp16",
+      "ms_events": 3.908275008201599,
+      "ms_timer": 3.813847900005385,
+      "allclose": true,
+      "tflops": 35.16614188704259
+    },
+    {
+      "step": "4 torch.compile",
+      "variant": "block eager",
+      "ms_events": 2.2691879272460938,
+      "ms_timer": 2.598104725000212,
+      "allclose": null
+    },
+    {
+      "step": "4 torch.compile",
+      "variant": "block torch.compile",
+      "ms_events": 2.2452679872512817,
+      "ms_timer": 2.4291924999033654,
+      "allclose": true
+    },
+    {
+      "step": "5 Triton",
+      "variant": "rmsnorm eager torch",
+      "ms_events": 4.006498098373413,
+      "ms_timer": 4.00810480000473,
+      "allclose": null,
+      "gbps": 33.50001040921264
+    },
+    {
+      "step": "5 Triton",
+      "variant": "rmsnorm Triton",
+      "ms_events": 0.3939819931983948,
+      "ms_timer": 0.3924620199995843,
+      "allclose": true,
+      "gbps": 340.6697014510836
+    },
+    {
+      "step": "6 C++ ext",
+      "variant": "rmsnorm CUDA/HIP C++ extension",
+      "ms_events": 0.49082250893116,
+      "ms_timer": 0.4981885100005457,
+      "allclose": true,
+      "gbps": 273.4547123608478
+    },
+    {
+      "step": "5 Triton",
+      "variant": "F.rms_norm (built-in)",
+      "ms_events": 0.4077015072107315,
+      "ms_timer": 0.4009597999993275,
+      "allclose": true,
+      "gbps": 329.2058666111968
+    }
+  ]
+}

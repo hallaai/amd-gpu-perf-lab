@@ -1,0 +1,21 @@
+USDT:2026-11-27 13:39:17 16526:16526 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 13:39:17 16526:16526 SyncActivityProfilerHandler.cpp:46] profiler_stop
+Mean time: 1.405 ms
+Peak memory: 171.0 MB
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg       CPU Mem  Self CPU Mem      CUDA Mem  Self CUDA Mem    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                forward         0.00%       0.000us         0.00%       0.000us       0.000us       2.778ms       102.10%       2.778ms       2.778ms           0 B           0 B           0 B           0 B             1  
+                                                forward         3.58%     109.304us        14.26%     435.610us     435.610us       0.000us         0.00%       2.721ms       2.721ms           0 B           0 B           0 B      -3.00 MB             1  
+                                           aten::linear         0.24%       7.220us         9.61%     293.798us     146.899us       0.000us         0.00%       2.716ms       1.358ms           0 B           0 B       2.00 MB           0 B             2  
+                                            aten::addmm         5.72%     174.790us         8.06%     246.348us     123.174us       2.716ms        99.84%       2.716ms       1.358ms           0 B           0 B       2.00 MB       2.00 MB             2  
+Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACE...         0.00%       0.000us         0.00%       0.000us       0.000us       2.701ms        99.28%       2.701ms       1.351ms           0 B           0 B           0 B           0 B             2  
+                                   hipDeviceSynchronize        85.74%       2.620ms        85.74%       2.620ms       2.620ms       1.359ms        49.95%       1.359ms       1.359ms           0 B           0 B           0 B           0 B             1  
+void at::native::elementwise_kernel_manual_unroll<12...         0.00%       0.000us         0.00%       0.000us       0.000us      15.038us         0.55%      15.038us       7.519us           0 B           0 B           0 B           0 B             2  
+                                             aten::relu         0.28%       8.602us         1.06%      32.508us      32.508us       0.000us         0.00%       4.439us       4.439us           0 B           0 B       1.00 MB           0 B             1  
+                                        aten::clamp_min         0.50%      15.133us         0.78%      23.906us      23.906us       4.439us         0.16%       4.439us       4.439us           0 B           0 B       1.00 MB       1.00 MB             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       4.439us         0.16%       4.439us       4.439us           0 B           0 B           0 B           0 B             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 3.056ms
+Self CUDA time total: 2.721ms
+

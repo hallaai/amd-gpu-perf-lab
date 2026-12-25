@@ -1,0 +1,13 @@
+backend=HIP device="AMD Radeon Pro V710 MxGPU" SMs/CUs=27 warp=32 clock=2585MHz peak_dram(clock-derived, unreliable on AMD)=56GB/s smem/block=64KB regs/block=196608
+
+[lab02] n=67108864 floats, block=256, persistent grid=216 (GFLOP/s column = Gadds/s)
+  atomic_naive(n/16)               0.191 ms       21.9 GFLOP/s     87.6 GB/s  err=1.22e-02  OK
+RESULT {"lab":"reduction","variant":"atomic_naive(n/16)","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":0.19148,"gflops":21.90,"gbps":87.62,"peak_gbps":56.0,"max_err":1.217e-02,"ok":true,"n":4194304}
+  smem_tree                        1.198 ms       56.0 GFLOP/s    224.1 GB/s  err=2.84e-02  OK
+RESULT {"lab":"reduction","variant":"smem_tree","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":1.19787,"gflops":56.02,"gbps":224.09,"peak_gbps":56.0,"max_err":2.837e-02,"ok":true,"n":67108864}
+  warp_shuffle                     0.779 ms       86.2 GFLOP/s    344.6 GB/s  err=4.40e-04  OK
+RESULT {"lab":"reduction","variant":"warp_shuffle","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":0.77895,"gflops":86.15,"gbps":344.61,"peak_gbps":56.0,"max_err":4.399e-04,"ok":true,"n":67108864}
+  warp_shuffle_f4                  0.724 ms       92.7 GFLOP/s    370.7 GB/s  err=2.73e-03  OK
+RESULT {"lab":"reduction","variant":"warp_shuffle_f4","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":0.72420,"gflops":92.67,"gbps":370.67,"peak_gbps":56.0,"max_err":2.734e-03,"ok":true,"n":67108864}
+  hipcub_DeviceReduce              0.701 ms       95.7 GFLOP/s    382.7 GB/s  err=4.84e-05  OK
+RESULT {"lab":"reduction","variant":"hipcub_DeviceReduce","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":0.70136,"gflops":95.68,"gbps":382.74,"peak_gbps":56.0,"max_err":4.840e-05,"ok":true,"n":67108864}

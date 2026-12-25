@@ -1,0 +1,168 @@
+{
+  "device": {
+    "backend": "hip",
+    "device": "AMD Radeon Pro V710 MxGPU",
+    "gpu": "V710",
+    "arch": "gfx1101",
+    "sm_or_cu_count": 27,
+    "memory_gb": 27.0,
+    "torch": "2.14.1+rocm7.2",
+    "gpu_runtime": "7.2.53211",
+    "triton": "3.8.0"
+  },
+  "results": {
+    "dcnv2": [
+      {
+        "workload": "dcnv2",
+        "variant": "v0 original: CPU, 24 threads",
+        "step_ms": 10.103134599989971,
+        "items_per_s": 810837.460287635,
+        "loss_end": 0.8543245196342468
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v1 naive GPU port: CPU data, .to(cuda) per batch, float(loss)",
+        "step_ms": 3.8724007500150037,
+        "items_per_s": 2115483.527878219,
+        "loss_end": 0.8543461561203003,
+        "peak_mem_mb": 86.653952,
+        "gpu_busy_pct": 85.35296008952221,
+        "kernels_per_step": 78.0,
+        "kernel_ms_per_step": 3.305208666666665,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v2 data resident on GPU, no per-step sync",
+        "step_ms": 3.7147258250115556,
+        "items_per_s": 2205277.1552728303,
+        "loss_end": 0.8520153164863586,
+        "peak_mem_mb": 231.220224,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 156.0,
+        "kernel_ms_per_step": 4.287091666666666,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Optimizer.step#Adam.step",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v3 v2 + AMP fp16 (GradScaler)",
+        "step_ms": 1.9639968000092267,
+        "items_per_s": 4171086.225782809,
+        "loss_end": 0.8520343899726868,
+        "peak_mem_mb": 225.142272,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 205.0,
+        "kernel_ms_per_step": 2.496798999999997,
+        "top_kernels": [
+          "Optimizer.step#Adam.step",
+          "Cijk_Ailk_Bjlk_HHS_BH_MT32x32x32_MI16x16x16x1_SN_1LDSB1_APM1_ABV0_ACED0_AF0EM1_A",
+          "void at::native::vectorized_templated_elementwise_kernel<4, at::native::BinaryFu"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v4 v2 + fused Adam",
+        "step_ms": 3.3670133499981603,
+        "items_per_s": 2433016.786228209,
+        "loss_end": 0.8520303964614868,
+        "peak_mem_mb": 231.226368,
+        "gpu_busy_pct": 94.51889065626678,
+        "kernels_per_step": 74.0,
+        "kernel_ms_per_step": 3.1824636666666666,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v5 v4 + torch.compile",
+        "step_ms": 3.083288225002434,
+        "items_per_s": 2656903.734646323,
+        "loss_end": 0.8520100712776184,
+        "peak_mem_mb": 226.116096,
+        "gpu_busy_pct": 93.799772265243,
+        "kernels_per_step": 65.0,
+        "kernel_ms_per_step": 2.8921173333333368,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v6 v4 + torch.compile reduce-overhead (CUDA graphs)",
+        "step_ms": 3.236501374999534,
+        "items_per_s": 2531128.231021122,
+        "loss_end": 0.8520100712776184,
+        "peak_mem_mb": 212.900864,
+        "gpu_busy_pct": 94.02514157746772,
+        "kernels_per_step": 67.0,
+        "kernel_ms_per_step": 3.0431250000000016,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v7 v6 with batch 65536",
+        "step_ms": 25.538548624990653,
+        "items_per_s": 2566159.9240557463,
+        "loss_end": 0.8322027921676636,
+        "peak_mem_mb": 300.963328,
+        "gpu_busy_pct": 98.06827984275273,
+        "kernels_per_step": 68.0,
+        "kernel_ms_per_step": 25.045215333333314,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v8 v4 + preferred_blas_library=cublaslt (hipBLASLt on AMD)",
+        "step_ms": 2.327341149998574,
+        "items_per_s": 3519896.5136696952,
+        "loss_end": 0.8520160913467407,
+        "peak_mem_mb": 323.544576,
+        "gpu_busy_pct": 93.80103127559701,
+        "kernels_per_step": 74.0,
+        "kernel_ms_per_step": 2.1830700000000016,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_S_B_Bias_HA_S_SAV_UserArgs_MT16x16x16_SN_LDSB0_AFC1_AFEM1_AFEM1_A",
+          "Cijk_Ailk_Bljk_S_B_Bias_HA_S_SAV_UserArgs_MT16x16x8_SN_LDSB0_AFC1_AFEM1_AFEM1_AS",
+          "Cijk_Ailk_Bjlk_S_B_Bias_HA_S_SAV_UserArgs_MT8x8x8_SN_LDSB0_AFC1_AFEM1_AFEM1_ASEM"
+        ]
+      },
+      {
+        "workload": "dcnv2",
+        "variant": "v9 v4 + TunableOp (benchmark every BLAS solution per shape)",
+        "step_ms": 1.858340450007745,
+        "items_per_s": 4408234.239299832,
+        "loss_end": 0.8520100712776184,
+        "peak_mem_mb": 390.65344,
+        "gpu_busy_pct": 92.6993041915159,
+        "kernels_per_step": 74.0,
+        "kernel_ms_per_step": 1.7226686666666653,
+        "top_kernels": [
+          "Cijk_Ailk_Bjlk_S_B_Bias_HA_S_SAV_UserArgs_MT8x8x16_SN_LDSB0_AFC1_AFEM1_AFEM1_ASE",
+          "Cijk_Ailk_Bljk_S_B_Bias_HA_S_SAV_UserArgs_MT8x8x16_SN_LDSB0_AFC1_AFEM1_AFEM1_ASE",
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ]
+      }
+    ]
+  }
+}

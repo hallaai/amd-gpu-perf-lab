@@ -1,0 +1,8 @@
+# Analysis side (notebooks, charts, CPU tests). The GPU side installs PyTorch for ROCm or CUDA
+# separately: see scripts/setup_amd.sh / scripts/setup_nvidia.sh.
+numpy
+pandas
+matplotlib
+nbformat
+jupyter
+pytest

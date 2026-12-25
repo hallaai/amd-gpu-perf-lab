@@ -1,0 +1,21 @@
+W1127 13:21:12.366399   14590 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.003818 sec
+W1127 13:21:12.366639   14590 simple_timer.cpp:55] [rocprofv3] 'python -m experiments.p01_profile_target' ::     0.000000 sec
+W1127 13:21:12.493656   14590 tool.cpp:3776] HIP (compiler) version 7.2.0 initialized (instance=0)
+W1127 13:21:13.534156   14590 tool.cpp:3776] HIP (runtime) version 7.2.0 initialized (instance=0)
+W1127 13:21:13.548142   14590 tool.cpp:3776] HSA version 8.20.1 initialized (instance=0)
+done
+W1127 13:21:15.374618   14590 simple_timer.cpp:55] [rocprofv3] 'python -m experiments.p01_profile_target' ::     3.007978 sec
+E1127 13:21:15.404192   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_kernel_stats.csv
+E1127 13:21:15.404469   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_kernel_trace.csv
+E1127 13:21:15.428615   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_hip_api_stats.csv
+E1127 13:21:15.428876   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_hip_api_trace.csv
+E1127 13:21:15.630786   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_memory_copy_stats.csv
+E1127 13:21:15.631000   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_memory_copy_trace.csv
+E1127 13:21:15.634942   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_agent_info.csv
+E1127 13:21:15.635124   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_domain_stats.csv
+[693.477]       perfetto.cc:47314 Configured tracing session 1, #sources:1, duration:0 ms, #buffers:1, total buffer size:1048576 KB, total sessions:1, uid:0 session name: ""
+E1127 13:21:19.596244   14590 output_stream.cpp:110] Opened result file: /home/azureuser/gpu/results/hip_v710/rocprofv3_mlp/gpu-v710/14590_results.pftrace
+[697.496]       perfetto.cc:48889 Tracing session 1 ended, total sessions:0
+W1127 13:21:19.661839   14590 simple_timer.cpp:55] [rocprofv3] output generation ::     4.278268 sec
+W1127 13:21:19.663133   14590 simple_timer.cpp:55] [rocprofv3] tool finalization ::     4.279794 sec
+W1127 13:21:19.663717   14597 tool.cpp:4682] [PPID=14589][PID=14590][TID=14597][signal_finalization_worker] rocprofv3 finalizing after signal 0...

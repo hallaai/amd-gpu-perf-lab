@@ -1,0 +1,12 @@
+................................                                         [100%]
+=============================== warnings summary ===============================
+tests/test_models.py::test_sdpa_equals_textbook_attention
+  /home/azureuser/gpu/pyperf/models.py:166: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:438.)
+    y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+
+tests/test_models.py::test_sdpa_equals_textbook_attention
+  /home/azureuser/gpu/pyperf/models.py:166: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:498.)
+    y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+32 passed, 2 warnings in 5.37s

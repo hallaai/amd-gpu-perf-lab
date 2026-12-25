@@ -1,0 +1,4 @@
+   [32mINFO[0m fatal: not a git repository (or any of the parent directories): .git
+[33mWARNING[0m [33mDetected GPU architecture: gfx1101 is currently NOT supported by the profile mode.[0m
+   [32mINFO[0m Supported architectures: ['gfx908', 'gfx90a', 'gfx940', 'gfx941', 'gfx942', 'gfx950', 'gfx1150', 'gfx1151', 'gfx1152', 'gfx1153', 'gfx1250']
+  [31mERROR[0m [31mCannot find a supported arch in rocminfo.[0m

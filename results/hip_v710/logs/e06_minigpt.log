@@ -1,0 +1,30 @@
+USDT:2026-11-27 14:04:46 20657:20657 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:47 20657:20657 SyncActivityProfilerHandler.cpp:46] profiler_stop
+/home/azureuser/gpu/pyperf/models.py:166: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:438.)
+  y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/home/azureuser/gpu/pyperf/models.py:166: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:498.)
+  y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+USDT:2026-11-27 14:04:59 20657:20657 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:05:00 20657:20657 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:05:07 20657:20657 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:05:07 20657:20657 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:05:14 20657:20657 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:05:15 20657:20657 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:05:33 20657:20657 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:05:33 20657:20657 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+
+== MiniGPT ==
+  v0 fp32, textbook attention, AdamW                      237.88 ms/step        68,876/s  busy=100.0%  kernels/step=  1019  loss=3.3212
+  v1 + scaled_dot_product_attention                       235.40 ms/step        69,600/s  busy=100.0%  kernels/step=  1061  loss=3.3212
+  v2 + AMP fp16                                           124.94 ms/step       131,132/s  busy=100.0%  kernels/step=  1263  loss=3.3212
+  v3 + fused AdamW                                        123.16 ms/step       133,033/s  busy= 99.0%  kernels/step=   661  loss=3.3212
+  v4 + torch.compile                                       79.94 ms/step       204,962/s  busy= 99.4%  kernels/step=   412  loss=3.3212
+variant                             step_ms  items_per_s  gpu_busy_pct  kernels_per_step  peak_mem_mb  loss_end
+----------------------------------  -------  -----------  ------------  ----------------  -----------  --------
+v0 fp32, textbook attention, AdamW  237.875  68876        100.000       1019              3370         3.321   
+v1 + scaled_dot_product_attention   235.404  69600        100.000       1061              3370         3.321   
+v2 + AMP fp16                       124.943  131132       100.000       1263              2599         3.321   
+v3 + fused AdamW                    123.157  133033       98.986        661.000           2600         3.321   
+v4 + torch.compile                  79.937   204962       99.403        412.000           2290         3.321   
+saved /home/azureuser/gpu/results/hip_v710/e06_training_minigpt.json

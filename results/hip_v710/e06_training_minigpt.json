@@ -1,0 +1,112 @@
+{
+  "device": {
+    "backend": "hip",
+    "device": "AMD Radeon Pro V710 MxGPU",
+    "gpu": "V710",
+    "arch": "gfx1101",
+    "sm_or_cu_count": 27,
+    "memory_gb": 27.0,
+    "torch": "2.14.1+rocm7.2",
+    "gpu_runtime": "7.2.53211",
+    "triton": "3.8.0"
+  },
+  "results": {
+    "minigpt": [
+      {
+        "workload": "minigpt",
+        "variant": "v0 fp32, textbook attention, AdamW",
+        "step_ms": 237.87526607497966,
+        "items_per_s": 68876.43373075899,
+        "loss_end": 3.321237564086914,
+        "peak_mem_mb": 3370.08384,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 1019.0,
+        "kernel_ms_per_step": 240.27110333333317,
+        "top_kernels": [
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ],
+        "tflops": 4.898007076838114,
+        "mfu_pct_fp16_peak": 8.905467412432936,
+        "params_m": 10.672512
+      },
+      {
+        "workload": "minigpt",
+        "variant": "v1 + scaled_dot_product_attention",
+        "step_ms": 235.40386785000464,
+        "items_per_s": 69599.53610634642,
+        "loss_end": 3.321237564086914,
+        "peak_mem_mb": 3369.690624,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 1061.0,
+        "kernel_ms_per_step": 238.56776333333383,
+        "top_kernels": [
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ],
+        "tflops": 4.9494290271491685,
+        "mfu_pct_fp16_peak": 8.998961867543942,
+        "params_m": 10.672512
+      },
+      {
+        "workload": "minigpt",
+        "variant": "v2 + AMP fp16",
+        "step_ms": 124.9426297250011,
+        "items_per_s": 131132.1847159869,
+        "loss_end": 3.3212380409240723,
+        "peak_mem_mb": 2599.479808,
+        "gpu_busy_pct": 100.0,
+        "kernels_per_step": 1263.0,
+        "kernel_ms_per_step": 129.04324366666705,
+        "top_kernels": [
+          "Optimizer.step#AdamW.step",
+          "void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kerne",
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ],
+        "tflops": 9.325197806420588,
+        "mfu_pct_fp16_peak": 16.954905102582888,
+        "params_m": 10.672512
+      },
+      {
+        "workload": "minigpt",
+        "variant": "v3 + fused AdamW",
+        "step_ms": 123.15725277499041,
+        "items_per_s": 133033.1720693197,
+        "loss_end": 3.3212363719940186,
+        "peak_mem_mb": 2599.51872,
+        "gpu_busy_pct": 98.98624719194997,
+        "kernels_per_step": 661.0,
+        "kernel_ms_per_step": 121.90874266666667,
+        "top_kernels": [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kerne",
+          "Cijk_Ailk_Bjlk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Alik_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A"
+        ],
+        "tflops": 9.46038264403865,
+        "mfu_pct_fp16_peak": 17.200695716433906,
+        "params_m": 10.672512
+      },
+      {
+        "workload": "minigpt",
+        "variant": "v4 + torch.compile",
+        "step_ms": 79.93657377498948,
+        "items_per_s": 204962.4999705231,
+        "loss_end": 3.321235179901123,
+        "peak_mem_mb": 2289.704448,
+        "gpu_busy_pct": 99.40340520098037,
+        "kernels_per_step": 412.0,
+        "kernel_ms_per_step": 79.4596763333334,
+        "top_kernels": [
+          "Cijk_Ailk_Bljk_SB_MT64x128x8_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_A",
+          "Cijk_Ailk_Bjlk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB1_APM1_ABV0_ACED0_AF0EM1",
+          "Cijk_Ailk_Bjlk_HHS_BH_MT128x128x16_MI16x16x16x1_SN_1LDSB1_APM1_ABV0_ACED0_AF0EM1"
+        ],
+        "tflops": 14.575490061903809,
+        "mfu_pct_fp16_peak": 26.500891021643287,
+        "params_m": 10.672512
+      }
+    ]
+  }
+}

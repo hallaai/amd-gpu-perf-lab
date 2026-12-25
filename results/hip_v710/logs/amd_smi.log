@@ -1,0 +1,205 @@
+GPU: 0
+    ASIC:
+        MARKET_NAME: AMD Radeon Pro V710 MxGPU
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x7461
+        SUBSYSTEM_ID: 0x0e34
+        REV_ID: 0x00
+        CHIP_REV_ID: 0x0f
+        EXTERNAL_REV_ID: 0x2f
+        ASIC_SERIAL: <masked>
+        OAM_ID: N/A
+        PHYSICAL_ACC_ID: N/A
+        NUM_COMPUTE_UNITS: 54
+        TARGET_GRAPHICS_VERSION: gfx1101
+        FLAGS: 266
+    BUS:
+        BDF: 0002:00:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 16 GT/s
+        PCIE_LEVELS:
+            0: (2.5 GT/s, 1)
+            1: (2.5 GT/s, 2)
+            2: (2.5 GT/s, 4)
+            3: (2.5 GT/s, 8)
+            4: (2.5 GT/s, 12)
+            5: (2.5 GT/s, 16)
+            6: (5.0 GT/s, 1)
+            7: (5.0 GT/s, 2)
+            8: (5.0 GT/s, 4)
+            9: (5.0 GT/s, 8)
+            10: (5.0 GT/s, 12)
+            11: (5.0 GT/s, 16)
+            12: (8.0 GT/s, 1)
+            13: (8.0 GT/s, 2)
+            14: (8.0 GT/s, 4)
+            15: (8.0 GT/s, 8)
+            16: (8.0 GT/s, 12)
+            17: (8.0 GT/s, 16)
+            18: (16.0 GT/s, 1)
+            19: (16.0 GT/s, 2)
+            20: (16.0 GT/s, 4)
+            21: (16.0 GT/s, 8)
+            22: (16.0 GT/s, 12)
+            23: (16.0 GT/s, 16)
+        PCIE_INTERFACE_VERSION: Gen 4
+        SLOT_TYPE: CEM
+    IFWI:
+        NAME: AMD D71903_NAVI32_A0_GLXL_SRIOV_28GB_AZURE
+        BUILD_DATE: 2026/01/28 11:29
+        PART_NUMBER: 113-D7190300-105
+        VERSION: 00176328
+        BOOT_FIRMWARE: 022.002.001.028.000001
+    DRIVER:
+        NAME: amdgpu
+        VERSION: N/A
+        OS_KERNEL_VERSION: 7.0.0-1020-azure
+    BOARD:
+        MODEL_NUMBER: N/A
+        PRODUCT_SERIAL: N/A
+        FRU_ID: N/A
+        PRODUCT_NAME: N/A
+        MANUFACTURER_NAME: Advanced Micro Devices, Inc. [AMD/ATI]
+    RAS:
+        EEPROM_VERSION: N/A
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: N/A
+        SINGLE_BIT_SCHEMA: N/A
+        DOUBLE_BIT_SCHEMA: N/A
+        POISON_SCHEMA: N/A
+        ECC_BLOCK_STATE: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 0
+        AFFINITY: 0
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000FFFFFF
+                CPU_CORES_AFFINITY: 0-23
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000FFFFFF
+                CPU_CORES_AFFINITY: 0-23
+    VRAM:
+        TYPE: GDDR6
+        VENDOR: SAMSUNG
+        SIZE: 25712 MB
+        BIT_WIDTH: 224
+        MAX_BANDWIDTH: N/A 
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_ACRONYM: L1D
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 54
+            TOTAL_CACHE_SIZE: 1728 KB
+        CACHE_1:
+            CACHE_ACRONYM: L1I
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 27
+            TOTAL_CACHE_SIZE: 864 KB
+        CACHE_2:
+            CACHE_ACRONYM: L1D
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 27
+            TOTAL_CACHE_SIZE: 432 KB
+        CACHE_3:
+            CACHE_ACRONYM: L1D
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 256 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 10
+            NUM_CACHE_INSTANCE: 3
+            TOTAL_CACHE_SIZE: 768 KB
+        CACHE_4:
+            CACHE_ACRONYM: L1D
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 256 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 8
+            NUM_CACHE_INSTANCE: 3
+            TOTAL_CACHE_SIZE: 768 KB
+        CACHE_5:
+            CACHE_ACRONYM: L2
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 56
+            NUM_CACHE_INSTANCE: 1
+            TOTAL_CACHE_SIZE: 4096 KB
+        CACHE_6:
+            CACHE_ACRONYM: L3
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 57344 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 56
+            NUM_CACHE_INSTANCE: 1
+            TOTAL_CACHE_SIZE: 57344 KB
+    MEM_CARVEOUT: N/A (UMA carveout is not supported on this ASIC/VBIOS)
+    AMPP: N/A (AMPP is not supported on this ASIC/VBIOS)
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 0
+            FREQUENCY_LEVELS:
+                LEVEL 0: 50 MHz
+                LEVEL 1: 500 MHz
+                LEVEL 2: 2585 MHz
+        MEM:
+            CURRENT_LEVEL: 3
+            FREQUENCY_LEVELS:
+                LEVEL 0: 96 MHz
+                LEVEL 1: 456 MHz
+                LEVEL 2: 772 MHz
+                LEVEL 3: 1000 MHz
+        DF:
+            CURRENT_LEVEL: 3
+            FREQUENCY_LEVELS:
+                LEVEL 0: 601 MHz
+                LEVEL 1: 1000 MHz
+                LEVEL 2: 1200 MHz
+                LEVEL 3: 1600 MHz
+                LEVEL 4: 1801 MHz
+                LEVEL 5: 2000 MHz
+                LEVEL 6: 2201 MHz
+                LEVEL 7: 2301 MHz
+        SOC:
+            CURRENT_LEVEL: 1
+            FREQUENCY_LEVELS:
+                LEVEL 0: 300 MHz
+                LEVEL 1: 1058 MHz
+                LEVEL 2: 1500 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 1
+            FREQUENCY_LEVELS:
+                LEVEL 0: 513 MHz
+                LEVEL 1: 812 MHz
+                LEVEL 2: 2934 MHz
+        VCLK1:
+            CURRENT_LEVEL: 1
+            FREQUENCY_LEVELS:
+                LEVEL 0: 513 MHz
+                LEVEL 1: 812 MHz
+                LEVEL 2: 2934 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            FREQUENCY_LEVELS:
+                LEVEL 0: 513 MHz
+                LEVEL 1: 2200 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            FREQUENCY_LEVELS:
+                LEVEL 0: 513 MHz
+                LEVEL 1: 2200 MHz
+

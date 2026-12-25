@@ -1,0 +1,10 @@
+USDT:2026-11-27 14:04:29 20505:20505 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:29 20505:20505 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+
+== DCNv2 ranker ==
+  v10 v4 + torch.compile max-autotune (Triton GEMM templates)      1.17 ms/step     7,026,595/s  busy= 87.0%  kernels/step=    61  loss=0.8520
+variant                                                      step_ms  items_per_s  gpu_busy_pct  kernels_per_step  peak_mem_mb  loss_end
+-----------------------------------------------------------  -------  -----------  ------------  ----------------  -----------  --------
+v10 v4 + torch.compile max-autotune (Triton GEMM templates)  1.166    7026595      86.975        61.000            193.689      0.852   
+saved /home/azureuser/gpu/results/hip_v710/e06_training_dcnv2_v10.json

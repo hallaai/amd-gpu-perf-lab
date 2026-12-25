@@ -1,0 +1,19 @@
+backend=HIP device="AMD Radeon Pro V710 MxGPU" SMs/CUs=27 warp=32 clock=2585MHz peak_dram(clock-derived, unreliable on AMD)=56GB/s smem/block=64KB regs/block=196608
+
+[lab03] M=N=K=4096  (137.4 GFLOP per GEMM)
+  blas vs CPU (64 sampled entries): max abs err 7.07e-05
+  k1_naive                       302.286 ms      454.7 GFLOP/s      0.7 GB/s  err=4.49e-06  OK
+RESULT {"lab":"matmul","variant":"k1_naive","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":302.28635,"gflops":454.66,"gbps":0.67,"peak_gbps":56.0,"max_err":4.494e-06,"ok":true,"size":4096}
+  k2_coalesced                   348.074 ms      394.9 GFLOP/s      0.6 GB/s  err=4.49e-06  OK
+RESULT {"lab":"matmul","variant":"k2_coalesced","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":348.07361,"gflops":394.86,"gbps":0.58,"peak_gbps":56.0,"max_err":4.494e-06,"ok":true,"size":4096}
+  k3_smem_tiled                   76.329 ms     1800.6 GFLOP/s      2.6 GB/s  err=4.49e-06  OK
+RESULT {"lab":"matmul","variant":"k3_smem_tiled","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":76.32925,"gflops":1800.61,"gbps":2.64,"peak_gbps":56.0,"max_err":4.494e-06,"ok":true,"size":4096}
+  k4_1d_blocktile                 40.099 ms     3427.5 GFLOP/s      5.0 GB/s  err=4.49e-06  OK
+RESULT {"lab":"matmul","variant":"k4_1d_blocktile","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":40.09890,"gflops":3427.50,"gbps":5.02,"peak_gbps":56.0,"max_err":4.494e-06,"ok":true,"size":4096}
+  k5_2d_blocktile                 19.526 ms     7038.6 GFLOP/s     10.3 GB/s  err=4.49e-06  OK
+RESULT {"lab":"matmul","variant":"k5_2d_blocktile","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":19.52637,"gflops":7038.63,"gbps":10.31,"peak_gbps":56.0,"max_err":4.494e-06,"ok":true,"size":4096}
+  k6_vectorized                   14.544 ms     9449.9 GFLOP/s     13.8 GB/s  err=4.49e-06  OK
+RESULT {"lab":"matmul","variant":"k6_vectorized","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":14.54399,"gflops":9449.88,"gbps":13.84,"peak_gbps":56.0,"max_err":4.494e-06,"ok":true,"size":4096}
+  blas_sgemm                      17.748 ms     7743.8 GFLOP/s     11.3 GB/s  err=0.00e+00  OK
+RESULT {"lab":"matmul","variant":"blas_sgemm","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"default","ms":17.74825,"gflops":7743.80,"gbps":11.34,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"size":4096}
+  (FP16 matrix-core variants skipped on HIP: see docs for rocWMMA / MFMA)

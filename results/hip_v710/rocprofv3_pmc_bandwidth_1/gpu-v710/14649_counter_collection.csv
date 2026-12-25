@@ -1,0 +1,881 @@
+"Correlation_Id","Dispatch_Id","Agent_Id","Queue_Id","Process_Id","Thread_Id","Grid_Size","Kernel_Id","Kernel_Name","Workgroup_Size","LDS_Block_Size","Scratch_Size","VGPR_Count","Accum_VGPR_Count","SGPR_Count","Counter_Name","Counter_Value","Start_Timestamp","End_Timestamp"
+1,1,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701087148340,2701088598432
+1,1,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_SALU",3031204.000000,2701087148340,2701088598432
+1,1,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_VALU",6060436.000000,2701087148340,2701088598432
+1,1,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_WAVES",208.000000,2701087148340,2701088598432
+2,2,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701089088836,2701090723849
+2,2,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041216.000000,2701089088836,2701090723849
+2,2,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16164864.000000,2701089088836,2701090723849
+2,2,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020608.000000,2701089088836,2701090723849
+3,3,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701090987131,2701092489624
+3,3,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041152.000000,2701090987131,2701092489624
+3,3,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16164608.000000,2701090987131,2701092489624
+3,3,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020576.000000,2701090987131,2701092489624
+4,4,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701092872347,2701094376680
+4,4,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041296.000000,2701092872347,2701094376680
+4,4,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16165184.000000,2701092872347,2701094376680
+4,4,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020648.000000,2701092872347,2701094376680
+5,5,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701094521341,2701096027274
+5,5,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701094521341,2701096027274
+5,5,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701094521341,2701096027274
+5,5,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701094521341,2701096027274
+6,6,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701096398197,2701097820809
+6,6,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041840.000000,2701096398197,2701097820809
+6,6,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16167360.000000,2701096398197,2701097820809
+6,6,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020920.000000,2701096398197,2701097820809
+7,7,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701098054681,2701099560414
+7,7,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2108848.000000,2701098054681,2701099560414
+7,7,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7174840.000000,2701098054681,2701099560414
+7,7,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7928.000000,2701098054681,2701099560414
+8,8,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701099906016,2701101328308
+8,8,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041952.000000,2701099906016,2701101328308
+8,8,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16167808.000000,2701099906016,2701101328308
+8,8,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020976.000000,2701099906016,2701101328308
+9,9,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701101522080,2701103028253
+9,9,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701101522080,2701103028253
+9,9,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701101522080,2701103028253
+9,9,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701101522080,2701103028253
+10,10,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701103396856,2701104819068
+10,10,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041584.000000,2701103396856,2701104819068
+10,10,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16166336.000000,2701103396856,2701104819068
+10,10,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020792.000000,2701103396856,2701104819068
+11,11,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701105038490,2701106543182
+11,11,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2096080.000000,2701105038490,2701106543182
+11,11,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7131400.000000,2701105038490,2701106543182
+11,11,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7880.000000,2701105038490,2701106543182
+12,12,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701106906225,2701108328917
+12,12,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041456.000000,2701106906225,2701108328917
+12,12,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16165824.000000,2701106906225,2701108328917
+12,12,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020728.000000,2701106906225,2701108328917
+13,13,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701108521849,2701110030342
+13,13,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701108521849,2701110030342
+13,13,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701108521849,2701110030342
+13,13,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701108521849,2701110030342
+14,14,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701110392305,2701111812077
+14,14,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4040400.000000,2701110392305,2701111812077
+14,14,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16161600.000000,2701110392305,2701111812077
+14,14,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020200.000000,2701110392305,2701111812077
+15,15,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701112038228,2701113544161
+15,15,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701112038228,2701113544161
+15,15,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701112038228,2701113544161
+15,15,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701112038228,2701113544161
+16,16,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701113908364,2701115329256
+16,16,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041328.000000,2701113908364,2701115329256
+16,16,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16165312.000000,2701113908364,2701115329256
+16,16,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020664.000000,2701113908364,2701115329256
+17,17,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701115521008,2701117028820
+17,17,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2104592.000000,2701115521008,2701117028820
+17,17,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7160360.000000,2701115521008,2701117028820
+17,17,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7912.000000,2701115521008,2701117028820
+18,18,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701117392904,2701118812395
+18,18,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041216.000000,2701117392904,2701118812395
+18,18,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16164864.000000,2701117392904,2701118812395
+18,18,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020608.000000,2701117392904,2701118812395
+19,19,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701119037637,2701120543090
+19,19,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701119037637,2701120543090
+19,19,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701119037637,2701120543090
+19,19,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701119037637,2701120543090
+20,20,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701120904453,2701122327385
+20,20,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4042064.000000,2701120904453,2701122327385
+20,20,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16168256.000000,2701120904453,2701122327385
+20,20,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2021032.000000,2701120904453,2701122327385
+21,21,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701122520377,2701124025189
+21,21,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701122520377,2701124025189
+21,21,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701122520377,2701124025189
+21,21,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701122520377,2701124025189
+22,22,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701124391032,2701125808844
+22,22,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041712.000000,2701124391032,2701125808844
+22,22,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16166848.000000,2701124391032,2701125808844
+22,22,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020856.000000,2701124391032,2701125808844
+23,23,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701126032686,2701127538579
+23,23,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701126032686,2701127538579
+23,23,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701126032686,2701127538579
+23,23,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701126032686,2701127538579
+24,24,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701127904862,2701129325554
+24,24,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4042368.000000,2701127904862,2701129325554
+24,24,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16169472.000000,2701127904862,2701129325554
+24,24,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2021184.000000,2701127904862,2701129325554
+25,25,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701129522616,2701131027908
+25,25,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701129522616,2701131027908
+25,25,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701129522616,2701131027908
+25,25,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701129522616,2701131027908
+26,26,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701131390911,2701132812803
+26,26,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041984.000000,2701131390911,2701132812803
+26,26,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16167936.000000,2701131390911,2701132812803
+26,26,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020992.000000,2701131390911,2701132812803
+27,27,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701133031745,2701134537558
+27,27,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2100336.000000,2701133031745,2701134537558
+27,27,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7145880.000000,2701133031745,2701134537558
+27,27,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7896.000000,2701133031745,2701134537558
+28,28,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701134903561,2701136325213
+28,28,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4040992.000000,2701134903561,2701136325213
+28,28,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16163968.000000,2701134903561,2701136325213
+28,28,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020496.000000,2701134903561,2701136325213
+29,29,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701136520804,2701138026897
+29,29,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701136520804,2701138026897
+29,29,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701136520804,2701138026897
+29,29,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701136520804,2701138026897
+30,30,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701138392700,2701139811512
+30,30,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041408.000000,2701138392700,2701139811512
+30,30,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16165632.000000,2701138392700,2701139811512
+30,30,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020704.000000,2701138392700,2701139811512
+31,31,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701140033694,2701141539827
+31,31,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2108848.000000,2701140033694,2701141539827
+31,31,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7174840.000000,2701140033694,2701141539827
+31,31,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7928.000000,2701140033694,2701141539827
+32,32,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701141904350,2701143326642
+32,32,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041872.000000,2701141904350,2701143326642
+32,32,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16167488.000000,2701141904350,2701143326642
+32,32,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020936.000000,2701141904350,2701143326642
+33,33,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701143520963,2701145025696
+33,33,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701143520963,2701145025696
+33,33,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701143520963,2701145025696
+33,33,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701143520963,2701145025696
+34,34,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701145391139,2701146817311
+34,34,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041552.000000,2701145391139,2701146817311
+34,34,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16166208.000000,2701145391139,2701146817311
+34,34,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020776.000000,2701145391139,2701146817311
+35,35,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701147032453,2701148538825
+35,35,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701147032453,2701148538825
+35,35,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701147032453,2701148538825
+35,35,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701147032453,2701148538825
+36,36,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701148907189,2701150329161
+36,36,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041728.000000,2701148907189,2701150329161
+36,36,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16166912.000000,2701148907189,2701150329161
+36,36,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020864.000000,2701148907189,2701150329161
+37,37,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701150522974,2701152028867
+37,37,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2104592.000000,2701150522974,2701152028867
+37,37,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7160360.000000,2701150522974,2701152028867
+37,37,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7912.000000,2701150522974,2701152028867
+38,38,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701152735192,2701154156804
+38,38,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041840.000000,2701152735192,2701154156804
+38,38,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16167360.000000,2701152735192,2701154156804
+38,38,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020920.000000,2701152735192,2701154156804
+39,39,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701154380836,2701155886808
+39,39,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701154380836,2701155886808
+39,39,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701154380836,2701155886808
+39,39,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701154380836,2701155886808
+40,40,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701156277612,2701157700224
+40,40,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041056.000000,2701156277612,2701157700224
+40,40,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16164224.000000,2701156277612,2701157700224
+40,40,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020528.000000,2701156277612,2701157700224
+41,41,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701157905235,2701159412848
+41,41,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701157905235,2701159412848
+41,41,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701157905235,2701159412848
+41,41,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701157905235,2701159412848
+42,42,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701159777651,2701161199263
+42,42,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041584.000000,2701159777651,2701161199263
+42,42,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16166336.000000,2701159777651,2701161199263
+42,42,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020792.000000,2701159777651,2701161199263
+43,43,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701161394095,2701162901868
+43,43,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701161394095,2701162901868
+43,43,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701161394095,2701162901868
+43,43,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701161394095,2701162901868
+44,44,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701163285511,2701164705883
+44,44,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4041552.000000,2701163285511,2701164705883
+44,44,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",16166208.000000,2701163285511,2701164705883
+44,44,"Agent 1",2,14649,14649,67108864,23,"copy_naive(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",2020776.000000,2701163285511,2701164705883
+45,45,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701212574598,2701213910929
+45,45,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_SALU",3031204.000000,2701212574598,2701213910929
+45,45,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_VALU",6060436.000000,2701212574598,2701213910929
+45,45,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_WAVES",208.000000,2701212574598,2701213910929
+46,46,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701214145514,2701216627284
+46,46,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701214145514,2701216627284
+46,46,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701214145514,2701216627284
+46,46,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701214145514,2701216627284
+47,47,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701217188525,2701219433694
+47,47,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701217188525,2701219433694
+47,47,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701217188525,2701219433694
+47,47,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701217188525,2701219433694
+48,48,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701219595135,2701221897464
+48,48,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701219595135,2701221897464
+48,48,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701219595135,2701221897464
+48,48,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701219595135,2701221897464
+49,49,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701222264936,2701223780262
+49,49,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2096080.000000,2701222264936,2701223780262
+49,49,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7131400.000000,2701222264936,2701223780262
+49,49,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7880.000000,2701222264936,2701223780262
+50,50,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701224150863,2701226118031
+50,50,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701224150863,2701226118031
+50,50,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701224150863,2701226118031
+50,50,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701224150863,2701226118031
+51,51,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701226312512,2701227821518
+51,51,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2104592.000000,2701226312512,2701227821518
+51,51,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7160360.000000,2701226312512,2701227821518
+51,51,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7912.000000,2701226312512,2701227821518
+52,52,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701228133080,2701230122088
+52,52,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701228133080,2701230122088
+52,52,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701228133080,2701230122088
+52,52,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701228133080,2701230122088
+53,53,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701230294258,2701231806025
+53,53,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701230294258,2701231806025
+53,53,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701230294258,2701231806025
+53,53,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701230294258,2701231806025
+54,54,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701232131546,2701234147034
+54,54,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701232131546,2701234147034
+54,54,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701232131546,2701234147034
+54,54,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701232131546,2701234147034
+55,55,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701234289165,2701235803331
+55,55,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701234289165,2701235803331
+55,55,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701234289165,2701235803331
+55,55,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701234289165,2701235803331
+56,56,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701236132492,2701238121860
+56,56,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701236132492,2701238121860
+56,56,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701236132492,2701238121860
+56,56,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701236132492,2701238121860
+57,57,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701238291701,2701239805747
+57,57,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701238291701,2701239805747
+57,57,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701238291701,2701239805747
+57,57,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701238291701,2701239805747
+58,58,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701240132028,2701242161357
+58,58,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701240132028,2701242161357
+58,58,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701240132028,2701242161357
+58,58,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701240132028,2701242161357
+59,59,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701242546288,2701244059654
+59,59,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701242546288,2701244059654
+59,59,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701242546288,2701244059654
+59,59,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701242546288,2701244059654
+60,60,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701244388296,2701246399224
+60,60,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701244388296,2701246399224
+60,60,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701244388296,2701246399224
+60,60,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701244388296,2701246399224
+61,61,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701246541584,2701248054991
+61,61,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701246541584,2701248054991
+61,61,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701246541584,2701248054991
+61,61,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701246541584,2701248054991
+62,62,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701248389752,2701250454560
+62,62,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701248389752,2701250454560
+62,62,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701248389752,2701250454560
+62,62,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701248389752,2701250454560
+63,63,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701250811312,2701252324118
+63,63,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701250811312,2701252324118
+63,63,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701250811312,2701252324118
+63,63,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701250811312,2701252324118
+64,64,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701252710879,2701254713248
+64,64,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701252710879,2701254713248
+64,64,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701252710879,2701254713248
+64,64,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701252710879,2701254713248
+65,65,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701254878388,2701256392354
+65,65,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701254878388,2701256392354
+65,65,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701254878388,2701256392354
+65,65,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701254878388,2701256392354
+66,66,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701256773796,2701258791324
+66,66,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701256773796,2701258791324
+66,66,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701256773796,2701258791324
+66,66,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701256773796,2701258791324
+67,67,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701259136636,2701260650522
+67,67,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701259136636,2701260650522
+67,67,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701259136636,2701260650522
+67,67,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701259136636,2701260650522
+68,68,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701261031603,2701263031771
+68,68,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701261031603,2701263031771
+68,68,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701261031603,2701263031771
+68,68,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701261031603,2701263031771
+69,69,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701263393813,2701264906579
+69,69,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701263393813,2701264906579
+69,69,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701263393813,2701264906579
+69,69,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701263393813,2701264906579
+70,70,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701265287741,2701267287989
+70,70,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701265287741,2701267287989
+70,70,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701265287741,2701267287989
+70,70,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701265287741,2701267287989
+71,71,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701267651140,2701269166266
+71,71,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701267651140,2701269166266
+71,71,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701267651140,2701269166266
+71,71,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701267651140,2701269166266
+72,72,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701269549428,2701271610756
+72,72,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701269549428,2701271610756
+72,72,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701269549428,2701271610756
+72,72,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701269549428,2701271610756
+73,73,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701271909107,2701273420834
+73,73,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2098208.000000,2701271909107,2701273420834
+73,73,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7138640.000000,2701271909107,2701273420834
+73,73,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7888.000000,2701271909107,2701273420834
+74,74,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701273768915,2701275837083
+74,74,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701273768915,2701275837083
+74,74,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701273768915,2701275837083
+74,74,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701273768915,2701275837083
+75,75,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701276135885,2701277648691
+75,75,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701276135885,2701277648691
+75,75,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701276135885,2701277648691
+75,75,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701276135885,2701277648691
+76,76,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701278037745,2701280095963
+76,76,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701278037745,2701280095963
+76,76,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701278037745,2701280095963
+76,76,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701278037745,2701280095963
+77,77,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701280603117,2701282114570
+77,77,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2096080.000000,2701280603117,2701282114570
+77,77,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7131400.000000,2701280603117,2701282114570
+77,77,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7880.000000,2701280603117,2701282114570
+78,78,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701282494774,2701284566792
+78,78,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701282494774,2701284566792
+78,78,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701282494774,2701284566792
+78,78,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701282494774,2701284566792
+79,79,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701284909525,2701286423819
+79,79,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2098208.000000,2701284909525,2701286423819
+79,79,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7138640.000000,2701284909525,2701286423819
+79,79,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7888.000000,2701284909525,2701286423819
+80,80,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701286770662,2701288792120
+80,80,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701286770662,2701288792120
+80,80,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701286770662,2701288792120
+80,80,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701286770662,2701288792120
+81,81,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701289138913,2701290651647
+81,81,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701289138913,2701290651647
+81,81,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701289138913,2701290651647
+81,81,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701289138913,2701290651647
+82,82,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701291028850,2701293062708
+82,82,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701291028850,2701293062708
+82,82,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701291028850,2701293062708
+82,82,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701291028850,2701293062708
+83,83,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701293396801,2701294909975
+83,83,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701293396801,2701294909975
+83,83,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701293396801,2701294909975
+83,83,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701293396801,2701294909975
+84,84,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701295288058,2701297351237
+84,84,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701295288058,2701297351237
+84,84,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701295288058,2701297351237
+84,84,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701295288058,2701297351237
+85,85,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701297652590,2701299165963
+85,85,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2098208.000000,2701297652590,2701299165963
+85,85,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7138640.000000,2701297652590,2701299165963
+85,85,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7888.000000,2701297652590,2701299165963
+86,86,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701299541166,2701301616745
+86,86,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701299541166,2701301616745
+86,86,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701299541166,2701301616745
+86,86,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701299541166,2701301616745
+87,87,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701301911108,2701303424881
+87,87,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2106720.000000,2701301911108,2701303424881
+87,87,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7167600.000000,2701301911108,2701303424881
+87,87,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7920.000000,2701301911108,2701303424881
+88,88,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701303771364,2701305777622
+88,88,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_SALU",4052272.000000,2701303771364,2701305777622
+88,88,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_INSTS_VALU",14149672.000000,2701303771364,2701305777622
+88,88,"Agent 1",2,14649,14649,55296,22,"copy_grid_stride(float const*, float*, unsigned long)",256,0,0,8,0,128,"SQ_WAVES",1664.000000,2701303771364,2701305777622
+89,89,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701350833208,2701352160262
+89,89,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_SALU",3031204.000000,2701350833208,2701352160262
+89,89,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_VALU",6060396.000000,2701350833208,2701352160262
+89,89,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_WAVES",208.000000,2701350833208,2701352160262
+90,90,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701352851548,2701354627047
+90,90,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701352851548,2701354627047
+90,90,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701352851548,2701354627047
+90,90,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701352851548,2701354627047
+91,91,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701355009091,2701356617547
+91,91,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701355009091,2701356617547
+91,91,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701355009091,2701356617547
+91,91,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701355009091,2701356617547
+92,92,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701356871430,2701358478487
+92,92,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701356871430,2701358478487
+92,92,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701356871430,2701358478487
+92,92,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701356871430,2701358478487
+93,93,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701358777180,2701360290156
+93,93,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701358777180,2701360290156
+93,93,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701358777180,2701360290156
+93,93,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701358777180,2701360290156
+94,94,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701360643360,2701362156976
+94,94,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701360643360,2701362156976
+94,94,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701360643360,2701362156976
+94,94,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701360643360,2701362156976
+95,95,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701362543910,2701364056085
+95,95,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701362543910,2701364056085
+95,95,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701362543910,2701364056085
+95,95,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701362543910,2701364056085
+96,96,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701364392769,2701365906305
+96,96,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701364392769,2701365906305
+96,96,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701364392769,2701365906305
+96,96,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701364392769,2701365906305
+97,97,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701366291099,2701367802195
+97,97,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2108848.000000,2701366291099,2701367802195
+97,97,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7174840.000000,2701366291099,2701367802195
+97,97,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7928.000000,2701366291099,2701367802195
+98,98,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701368135758,2701369648174
+98,98,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701368135758,2701369648174
+98,98,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701368135758,2701369648174
+98,98,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701368135758,2701369648174
+99,99,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701370030518,2701371540934
+99,99,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2098208.000000,2701370030518,2701371540934
+99,99,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7138640.000000,2701370030518,2701371540934
+99,99,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7888.000000,2701370030518,2701371540934
+100,100,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701371905178,2701373417074
+100,100,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701371905178,2701373417074
+100,100,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701371905178,2701373417074
+100,100,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701371905178,2701373417074
+101,101,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701373772677,2701375283573
+101,101,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701373772677,2701375283573
+101,101,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701373772677,2701375283573
+101,101,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701373772677,2701375283573
+102,102,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701375638617,2701377151473
+102,102,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701375638617,2701377151473
+102,102,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701375638617,2701377151473
+102,102,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701375638617,2701377151473
+103,103,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701377532947,2701379044923
+103,103,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2108848.000000,2701377532947,2701379044923
+103,103,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7174840.000000,2701377532947,2701379044923
+103,103,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7928.000000,2701377532947,2701379044923
+104,104,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701379392686,2701380905782
+104,104,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701379392686,2701380905782
+104,104,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701379392686,2701380905782
+104,104,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701379392686,2701380905782
+105,105,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701381290936,2701382803272
+105,105,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2106720.000000,2701381290936,2701382803272
+105,105,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7167600.000000,2701381290936,2701382803272
+105,105,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7920.000000,2701381290936,2701382803272
+106,106,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701383135755,2701384646331
+106,106,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701383135755,2701384646331
+106,106,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701383135755,2701384646331
+106,106,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701383135755,2701384646331
+107,107,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701385032405,2701386543221
+107,107,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2098208.000000,2701385032405,2701386543221
+107,107,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7138640.000000,2701385032405,2701386543221
+107,107,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7888.000000,2701385032405,2701386543221
+108,108,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701386907145,2701388420561
+108,108,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701386907145,2701388420561
+108,108,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701386907145,2701388420561
+108,108,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701386907145,2701388420561
+109,109,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701388778525,2701390289300
+109,109,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701388778525,2701390289300
+109,109,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701388778525,2701390289300
+109,109,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701388778525,2701390289300
+110,110,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701390637224,2701392150240
+110,110,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701390637224,2701392150240
+110,110,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701390637224,2701392150240
+110,110,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701390637224,2701392150240
+111,111,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701392535024,2701394045520
+111,111,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701392535024,2701394045520
+111,111,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701392535024,2701394045520
+111,111,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701392535024,2701394045520
+112,112,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701394392643,2701395903979
+112,112,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701394392643,2701395903979
+112,112,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701394392643,2701395903979
+112,112,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701394392643,2701395903979
+113,113,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701396294293,2701397805349
+113,113,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2108848.000000,2701396294293,2701397805349
+113,113,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7174840.000000,2701396294293,2701397805349
+113,113,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7928.000000,2701396294293,2701397805349
+114,114,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701398135673,2701399647569
+114,114,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701398135673,2701399647569
+114,114,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701398135673,2701399647569
+114,114,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701398135673,2701399647569
+115,115,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701400032103,2701401543718
+115,115,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701400032103,2701401543718
+115,115,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701400032103,2701401543718
+115,115,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701400032103,2701401543718
+116,116,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701401906002,2701403417778
+116,116,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701401906002,2701403417778
+116,116,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701401906002,2701403417778
+116,116,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701401906002,2701403417778
+117,117,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701403773252,2701405286588
+117,117,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701403773252,2701405286588
+117,117,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701403773252,2701405286588
+117,117,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701403773252,2701405286588
+118,118,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701405638471,2701407152327
+118,118,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701405638471,2701407152327
+118,118,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701405638471,2701407152327
+118,118,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701405638471,2701407152327
+119,119,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701407532801,2701409044537
+119,119,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2100336.000000,2701407532801,2701409044537
+119,119,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7145880.000000,2701407532801,2701409044537
+119,119,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7896.000000,2701407532801,2701409044537
+120,120,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701409392581,2701410909117
+120,120,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701409392581,2701410909117
+120,120,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701409392581,2701410909117
+120,120,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701409392581,2701410909117
+121,121,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701411288791,2701412801406
+121,121,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701411288791,2701412801406
+121,121,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701411288791,2701412801406
+121,121,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701411288791,2701412801406
+122,122,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701413136770,2701414652506
+122,122,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701413136770,2701414652506
+122,122,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701413136770,2701414652506
+122,122,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701413136770,2701414652506
+123,123,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701415031553,2701416544767
+123,123,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701415031553,2701416544767
+123,123,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701415031553,2701416544767
+123,123,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701415031553,2701416544767
+124,124,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701417251612,2701418763906
+124,124,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701417251612,2701418763906
+124,124,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701417251612,2701418763906
+124,124,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701417251612,2701418763906
+125,125,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701419145159,2701420659613
+125,125,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701419145159,2701420659613
+125,125,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701419145159,2701420659613
+125,125,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701419145159,2701420659613
+126,126,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701421041977,2701422553111
+126,126,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701421041977,2701422553111
+126,126,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701421041977,2701422553111
+126,126,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701421041977,2701422553111
+127,127,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701422912354,2701424426208
+127,127,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701422912354,2701424426208
+127,127,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701422912354,2701424426208
+127,127,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701422912354,2701424426208
+128,128,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701424779491,2701426294225
+128,128,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701424779491,2701426294225
+128,128,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701424779491,2701426294225
+128,128,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701424779491,2701426294225
+129,129,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701426640198,2701428152772
+129,129,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701426640198,2701428152772
+129,129,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701426640198,2701428152772
+129,129,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701426640198,2701428152772
+130,130,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701428537135,2701430050549
+130,130,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023056.000000,2701428537135,2701430050549
+130,130,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547416.000000,2701428537135,2701430050549
+130,130,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701428537135,2701430050549
+131,131,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701430397542,2701431908596
+131,131,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701430397542,2701431908596
+131,131,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701430397542,2701431908596
+131,131,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701430397542,2701431908596
+132,132,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701432299200,2701433811973
+132,132,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",1023040.000000,2701432299200,2701433811973
+132,132,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",3547360.000000,2701432299200,2701433811973
+132,132,"Agent 1",2,14649,14649,55296,20,"copy_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701432299200,2701433811973
+133,133,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701896319969,2701897650104
+133,133,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_SALU",3031204.000000,2701896319969,2701897650104
+133,133,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_VALU",6060396.000000,2701896319969,2701897650104
+133,133,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_WAVES",208.000000,2701896319969,2701897650104
+134,134,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701898298190,2701904998584
+134,134,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701898298190,2701904998584
+134,134,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701898298190,2701904998584
+134,134,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701898298190,2701904998584
+135,135,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701905137866,2701912154544
+135,135,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701905137866,2701912154544
+135,135,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701905137866,2701912154544
+135,135,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701905137866,2701912154544
+136,136,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701912397066,2701919820509
+136,136,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701912397066,2701919820509
+136,136,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701912397066,2701919820509
+136,136,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701912397066,2701919820509
+137,137,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701920142272,2701921591648
+137,137,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2096080.000000,2701920142272,2701921591648
+137,137,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7131400.000000,2701920142272,2701921591648
+137,137,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7880.000000,2701920142272,2701921591648
+138,138,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701921787331,2701926800866
+138,138,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701921787331,2701926800866
+138,138,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701921787331,2701926800866
+138,138,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701921787331,2701926800866
+139,139,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701927145270,2701928572006
+139,139,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701927145270,2701928572006
+139,139,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701927145270,2701928572006
+139,139,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701927145270,2701928572006
+140,140,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701928786808,2701935306481
+140,140,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701928786808,2701935306481
+140,140,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701928786808,2701935306481
+140,140,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701928786808,2701935306481
+141,141,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701935658185,2701937084560
+141,141,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701935658185,2701937084560
+141,141,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701935658185,2701937084560
+141,141,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701935658185,2701937084560
+142,142,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701937301923,2701944542163
+142,142,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701937301923,2701944542163
+142,142,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701937301923,2701944542163
+142,142,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701937301923,2701944542163
+143,143,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701944921277,2701946346453
+143,143,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2106720.000000,2701944921277,2701946346453
+143,143,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7167600.000000,2701944921277,2701946346453
+143,143,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7920.000000,2701944921277,2701946346453
+144,144,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701946521815,2701953085768
+144,144,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701946521815,2701953085768
+144,144,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701946521815,2701953085768
+144,144,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701946521815,2701953085768
+145,145,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701953398451,2701954826827
+145,145,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701953398451,2701954826827
+145,145,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701953398451,2701954826827
+145,145,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701953398451,2701954826827
+146,146,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701955030521,2701961718351
+146,146,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701955030521,2701961718351
+146,146,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701955030521,2701961718351
+146,146,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701955030521,2701961718351
+147,147,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701962155662,2701963583349
+147,147,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2096080.000000,2701962155662,2701963583349
+147,147,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7131400.000000,2701962155662,2701963583349
+147,147,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7880.000000,2701962155662,2701963583349
+148,148,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701963798150,2701970139738
+148,148,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701963798150,2701970139738
+148,148,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701963798150,2701970139738
+148,148,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701963798150,2701970139738
+149,149,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701970334819,2701971784065
+149,149,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2701970334819,2701971784065
+149,149,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2701970334819,2701971784065
+149,149,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2701970334819,2701971784065
+150,150,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701971975506,2701978274614
+150,150,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701971975506,2701978274614
+150,150,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701971975506,2701978274614
+150,150,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701971975506,2701978274614
+151,151,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701978645016,2701980094903
+151,151,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701978645016,2701980094903
+151,151,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701978645016,2701980094903
+151,151,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701978645016,2701980094903
+152,152,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701980287343,2701986667692
+152,152,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701980287343,2701986667692
+152,152,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701980287343,2701986667692
+152,152,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701980287343,2701986667692
+153,153,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701986923063,2701988328710
+153,153,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2701986923063,2701988328710
+153,153,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2701986923063,2701988328710
+153,153,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2701986923063,2701988328710
+154,154,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701988512990,2701995170940
+154,154,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701988512990,2701995170940
+154,154,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701988512990,2701995170940
+154,154,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701988512990,2701995170940
+155,155,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701995387951,2701996813838
+155,155,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2098208.000000,2701995387951,2701996813838
+155,155,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7138640.000000,2701995387951,2701996813838
+155,155,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7888.000000,2701995387951,2701996813838
+156,156,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2701997028399,2702002085741
+156,156,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2701997028399,2702002085741
+156,156,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2701997028399,2702002085741
+156,156,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2701997028399,2702002085741
+157,157,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702002388643,2702003816089
+157,157,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702002388643,2702003816089
+157,157,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702002388643,2702003816089
+157,157,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702002388643,2702003816089
+158,158,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702004027770,2702009265433
+158,158,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702004027770,2702009265433
+158,158,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702004027770,2702009265433
+158,158,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702004027770,2702009265433
+159,159,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702009671455,2702011074902
+159,159,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702009671455,2702011074902
+159,159,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702009671455,2702011074902
+159,159,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702009671455,2702011074902
+160,160,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702011297143,2702017385290
+160,160,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702011297143,2702017385290
+160,160,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702011297143,2702017385290
+160,160,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702011297143,2702017385290
+161,161,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702017650931,2702019103058
+161,161,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2104592.000000,2702017650931,2702019103058
+161,161,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7160360.000000,2702017650931,2702019103058
+161,161,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7912.000000,2702017650931,2702019103058
+162,162,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702019298461,2702025477294
+162,162,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702019298461,2702025477294
+162,162,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702019298461,2702025477294
+162,162,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702019298461,2702025477294
+163,163,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702025894766,2702027321493
+163,163,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2100336.000000,2702025894766,2702027321493
+163,163,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7145880.000000,2702025894766,2702027321493
+163,163,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7896.000000,2702025894766,2702027321493
+164,164,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702027523854,2702033192965
+164,164,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702027523854,2702033192965
+164,164,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702027523854,2702033192965
+164,164,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702027523854,2702033192965
+165,165,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702033392146,2702034817594
+165,165,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702033392146,2702034817594
+165,165,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702033392146,2702034817594
+165,165,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702033392146,2702034817594
+166,166,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702035034915,2702041024148
+166,166,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702035034915,2702041024148
+166,166,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702035034915,2702041024148
+166,166,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702035034915,2702041024148
+167,167,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702041390880,2702042818727
+167,167,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2702041390880,2702042818727
+167,167,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2702041390880,2702042818727
+167,167,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2702041390880,2702042818727
+168,168,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702043031568,2702048972201
+168,168,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702043031568,2702048972201
+168,168,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702043031568,2702048972201
+168,168,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702043031568,2702048972201
+169,169,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702049132732,2702050557539
+169,169,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702049132732,2702050557539
+169,169,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702049132732,2702050557539
+169,169,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702049132732,2702050557539
+170,170,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702050776220,2702057875579
+170,170,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702050776220,2702057875579
+170,170,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702050776220,2702057875579
+170,170,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702050776220,2702057875579
+171,171,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702058132820,2702059586388
+171,171,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702058132820,2702059586388
+171,171,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702058132820,2702059586388
+171,171,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702058132820,2702059586388
+172,172,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702059772189,2702065615861
+172,172,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702059772189,2702065615861
+172,172,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702059772189,2702065615861
+172,172,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702059772189,2702065615861
+173,173,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702065902892,2702067331420
+173,173,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2100336.000000,2702065902892,2702067331420
+173,173,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7145880.000000,2702065902892,2702067331420
+173,173,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7896.000000,2702065902892,2702067331420
+174,174,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702067513581,2702072900330
+174,174,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702067513581,2702072900330
+174,174,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702067513581,2702072900330
+174,174,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702067513581,2702072900330
+175,175,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702073133832,2702074561199
+175,175,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702073133832,2702074561199
+175,175,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702073133832,2702074561199
+175,175,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702073133832,2702074561199
+176,176,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702074774161,2702081208155
+176,176,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",12140176.000000,2702074774161,2702081208155
+176,176,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",86842632.000000,2702074774161,2702081208155
+176,176,"Agent 1",2,14649,14649,55296,19,"copy_uncoalesced(float const*, float*, unsigned long, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702074774161,2702081208155
+177,177,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702147833619,2702149169154
+177,177,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_SALU",3031204.000000,2702147833619,2702149169154
+177,177,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_INSTS_VALU",6060396.000000,2702147833619,2702149169154
+177,177,"Agent 1",2,14649,14649,6912,6,"__amd_rocclr_fillBufferUnAligned",256,0,0,8,0,128,"SQ_WAVES",208.000000,2702147833619,2702149169154
+178,178,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702149856680,2702152453628
+178,178,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702149856680,2702152453628
+178,178,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702149856680,2702152453628
+178,178,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702149856680,2702152453628
+179,179,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702152787791,2702155149776
+179,179,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702152787791,2702155149776
+179,179,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702152787791,2702155149776
+179,179,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702152787791,2702155149776
+180,180,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702155394499,2702157758484
+180,180,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702155394499,2702157758484
+180,180,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702155394499,2702157758484
+180,180,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702155394499,2702157758484
+181,181,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702158054917,2702159521693
+181,181,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2108848.000000,2702158054917,2702159521693
+181,181,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7174840.000000,2702158054917,2702159521693
+181,181,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7928.000000,2702158054917,2702159521693
+182,182,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702159907017,2702162230921
+182,182,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702159907017,2702162230921
+182,182,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702159907017,2702162230921
+182,182,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702159907017,2702162230921
+183,183,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702162554975,2702164019070
+183,183,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702162554975,2702164019070
+183,183,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702162554975,2702164019070
+183,183,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702162554975,2702164019070
+184,184,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702164395314,2702166721619
+184,184,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702164395314,2702166721619
+184,184,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702164395314,2702166721619
+184,184,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702164395314,2702166721619
+185,185,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702167054853,2702168518268
+185,185,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702167054853,2702168518268
+185,185,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702167054853,2702168518268
+185,185,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702167054853,2702168518268
+186,186,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702168907992,2702171230097
+186,186,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702168907992,2702171230097
+186,186,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702168907992,2702171230097
+186,186,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702168907992,2702171230097
+187,187,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702171553751,2702173021206
+187,187,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702171553751,2702173021206
+187,187,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702171553751,2702173021206
+187,187,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702171553751,2702173021206
+188,188,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702173398210,2702175719955
+188,188,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702173398210,2702175719955
+188,188,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702173398210,2702175719955
+188,188,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702173398210,2702175719955
+189,189,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702176054248,2702177516984
+189,189,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702176054248,2702177516984
+189,189,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702176054248,2702177516984
+189,189,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702176054248,2702177516984
+190,190,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702177909868,2702180234293
+190,190,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702177909868,2702180234293
+190,190,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702177909868,2702180234293
+190,190,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702177909868,2702180234293
+191,191,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702180560736,2702182024192
+191,191,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2104592.000000,2702180560736,2702182024192
+191,191,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7160360.000000,2702180560736,2702182024192
+191,191,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7912.000000,2702180560736,2702182024192
+192,192,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702182394436,2702184716780
+192,192,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702182394436,2702184716780
+192,192,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702182394436,2702184716780
+192,192,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702182394436,2702184716780
+193,193,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702185055214,2702186518550
+193,193,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2093952.000000,2702185055214,2702186518550
+193,193,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7124160.000000,2702185055214,2702186518550
+193,193,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7872.000000,2702185055214,2702186518550
+194,194,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702186914394,2702189237778
+194,194,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702186914394,2702189237778
+194,194,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702186914394,2702189237778
+194,194,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702186914394,2702189237778
+195,195,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702189555412,2702191020547
+195,195,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702189555412,2702191020547
+195,195,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702189555412,2702191020547
+195,195,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702189555412,2702191020547
+196,196,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702191397071,2702193719376
+196,196,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702191397071,2702193719376
+196,196,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702191397071,2702193719376
+196,196,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702191397071,2702193719376
+197,197,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702194054550,2702195517845
+197,197,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702194054550,2702195517845
+197,197,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702194054550,2702195517845
+197,197,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702194054550,2702195517845
+198,198,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702195914289,2702198235594
+198,198,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702195914289,2702198235594
+198,198,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702195914289,2702198235594
+198,198,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702195914289,2702198235594
+199,199,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702198559187,2702200019763
+199,199,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2098208.000000,2702198559187,2702200019763
+199,199,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7138640.000000,2702198559187,2702200019763
+199,199,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7888.000000,2702198559187,2702200019763
+200,200,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702200394647,2702202716032
+200,200,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702200394647,2702202716032
+200,200,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702200394647,2702202716032
+200,200,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702200394647,2702202716032
+201,201,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702203054585,2702204520601
+201,201,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702203054585,2702204520601
+201,201,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702203054585,2702204520601
+201,201,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702203054585,2702204520601
+202,202,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702204908525,2702207233150
+202,202,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702204908525,2702207233150
+202,202,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702204908525,2702207233150
+202,202,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702204908525,2702207233150
+203,203,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702207554253,2702209014269
+203,203,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702207554253,2702209014269
+203,203,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702207554253,2702209014269
+203,203,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702207554253,2702209014269
+204,204,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702209394833,2702211717417
+204,204,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702209394833,2702211717417
+204,204,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702209394833,2702211717417
+204,204,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702209394833,2702211717417
+205,205,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702212044875,2702213507401
+205,205,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702212044875,2702213507401
+205,205,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702212044875,2702213507401
+205,205,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702212044875,2702213507401
+206,206,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702214231443,2702216554973
+206,206,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702214231443,2702216554973
+206,206,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702214231443,2702216554973
+206,206,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702214231443,2702216554973
+207,207,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702216901545,2702218365471
+207,207,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702216901545,2702218365471
+207,207,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702216901545,2702218365471
+207,207,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702216901545,2702218365471
+208,208,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702218514792,2702220840122
+208,208,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702218514792,2702220840122
+208,208,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702218514792,2702220840122
+208,208,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702218514792,2702220840122
+209,209,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702221129553,2702222591440
+209,209,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702221129553,2702222591440
+209,209,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702221129553,2702222591440
+209,209,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702221129553,2702222591440
+210,210,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702222770440,2702225092690
+210,210,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702222770440,2702225092690
+210,210,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702222770440,2702225092690
+210,210,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702222770440,2702225092690
+211,211,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702225385372,2702226849938
+211,211,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702225385372,2702226849938
+211,211,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702225385372,2702226849938
+211,211,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702225385372,2702226849938
+212,212,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702227030459,2702229352469
+212,212,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702227030459,2702229352469
+212,212,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702227030459,2702229352469
+212,212,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702227030459,2702229352469
+213,213,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702229642910,2702231108076
+213,213,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702229642910,2702231108076
+213,213,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702229642910,2702231108076
+213,213,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702229642910,2702231108076
+214,214,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702231285957,2702233608367
+214,214,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702231285957,2702233608367
+214,214,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702231285957,2702233608367
+214,214,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702231285957,2702233608367
+215,215,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702233901328,2702235367095
+215,215,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702233901328,2702235367095
+215,215,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702233901328,2702235367095
+215,215,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702233901328,2702235367095
+216,216,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702235510455,2702237833945
+216,216,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702235510455,2702237833945
+216,216,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702235510455,2702237833945
+216,216,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702235510455,2702237833945
+217,217,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702238128287,2702239592493
+217,217,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702238128287,2702239592493
+217,217,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702238128287,2702239592493
+217,217,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702238128287,2702239592493
+218,218,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702239767854,2702242093664
+218,218,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052224.000000,2702239767854,2702242093664
+218,218,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560160.000000,2702239767854,2702242093664
+218,218,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702239767854,2702242093664
+219,219,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702242384425,2702243850231
+219,219,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_SALU",2110976.000000,2702242384425,2702243850231
+219,219,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_INSTS_VALU",7182080.000000,2702242384425,2702243850231
+219,219,"Agent 1",2,14649,14649,262144,24,"flush_read_kernel(HIP_vector_type<unsigned int, 4u> const*, unsigned long, unsigned int*)",256,0,0,16,0,128,"SQ_WAVES",7936.000000,2702242384425,2702243850231
+220,220,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_LDS",0.00000000e+00,2702244026592,2702246348802
+220,220,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_SALU",4052288.000000,2702244026592,2702246348802
+220,220,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_INSTS_VALU",5560248.000000,2702244026592,2702246348802
+220,220,"Agent 1",2,14649,14649,55296,21,"vadd_float4(HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u> const*, HIP_vector_type<float, 4u>*, unsigned long)",256,0,0,16,0,128,"SQ_WAVES",1664.000000,2702244026592,2702246348802

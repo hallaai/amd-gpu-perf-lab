@@ -1,0 +1,14 @@
+backend=HIP device="AMD Radeon Pro V710 MxGPU" SMs/CUs=27 warp=32 clock=2585MHz peak_dram(clock-derived, unreliable on AMD)=56GB/s smem/block=64KB regs/block=196608
+
+[lab06] warpSize seen by the kernel = 64
+  ballot count, full mask       : 519096 (expected 519096) OK
+  ballot count, 32-bit mask     : 259546 (expected 519096) WRONG
+  sum, hard-coded 64 lanes      : -0.7 (expected -0.7) OK
+  sum, warpSize-generic         : -0.7 (expected -0.7) OK
+RESULT {"lab":"wavefront","variant":"correctness","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"wave64","warp_size":64,"ballot_full_ok":true,"ballot_32bit_ok":false,"sum_hardcoded64_ok":true,"sum_generic_ok":true}
+  copy_block32_wave64              1.450 ms        0.0 GFLOP/s    370.2 GB/s  err=0.00e+00  OK
+RESULT {"lab":"wavefront","variant":"copy_block32_wave64","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"wave64","ms":1.45012,"gflops":0.00,"gbps":370.23,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"block":32,"warp_size":64}
+  copy_block64_wave64              1.483 ms        0.0 GFLOP/s    362.0 GB/s  err=0.00e+00  OK
+RESULT {"lab":"wavefront","variant":"copy_block64_wave64","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"wave64","ms":1.48325,"gflops":0.00,"gbps":361.96,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"block":64,"warp_size":64}
+  copy_block256_wave64             1.477 ms        0.0 GFLOP/s    363.5 GB/s  err=0.00e+00  OK
+RESULT {"lab":"wavefront","variant":"copy_block256_wave64","backend":"HIP","device":"AMD Radeon Pro V710 MxGPU","build":"wave64","ms":1.47685,"gflops":0.00,"gbps":363.52,"peak_gbps":56.0,"max_err":0.000e+00,"ok":true,"block":256,"warp_size":64}

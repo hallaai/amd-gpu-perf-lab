@@ -1,0 +1,22 @@
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+op                  variant               ms     gbps     pct_peak_bw  allclose
+------------------  --------------------  -----  -------  -----------  --------
+softmax 8192x1024   torch.softmax         0.109  306.542  68.425       True    
+softmax 8192x1024   naive torch (5 ops)   0.250  133.981  29.906       True    
+softmax 8192x1024   Triton fused          0.087  387.547  86.506       True    
+softmax 8192x1024   torch.compile(naive)  0.085  394.565  88.073       True    
+softmax 8192x4096   torch.softmax         0.329  408.251  91.127       True    
+softmax 8192x4096   naive torch (5 ops)   1.511  88.826   19.827       True    
+softmax 8192x4096   Triton fused          0.327  410.297  91.584       True    
+softmax 8192x4096   torch.compile(naive)  0.408  328.640  73.357       True    
+softmax 8192x16384  torch.softmax         1.519  353.448  78.895       True    
+softmax 8192x16384  naive torch (5 ops)   6.171  87.003   19.420       True    
+softmax 8192x16384  Triton fused          1.497  358.532  80.029       True    
+softmax 8192x16384  torch.compile(naive)  1.910  281.146  62.756       True    
+variant                     fwd_ms  fwd_bwd_ms  allclose_out_and_grad
+--------------------------  ------  ----------  ---------------------
+Embedding + masked mean     0.938   3.759       True                 
+nn.EmbeddingBag             0.206   2.157       True                 
+Triton fused bag            0.041   1.209       True                 
+torch.compile(masked mean)  0.072   0.854       True                 
+saved /home/azureuser/gpu/results/hip_v710/e05_kernels.json

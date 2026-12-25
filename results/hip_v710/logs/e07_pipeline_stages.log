@@ -1,0 +1,145 @@
+compiled square 4096                  128x128x32 w4 s1: ok 8192 B LDS
+compiled square 4096                  128x128x32 w4 s2: ok 16384 B LDS
+compiled square 4096                  128x128x32 w4 s3: ok 32768 B LDS
+compiled square 4096                  128x128x32 w4 s4: ok 49152 B LDS
+compiled square 4096                  128x128x32 w4 s5: ok 65536 B LDS
+compiled square 4096                  128x128x64 w4 s1: ok 16384 B LDS
+compiled square 4096                  128x128x64 w4 s2: ok 32768 B LDS
+compiled square 4096                  128x128x64 w4 s3: ok 65536 B LDS
+compiled square 4096                  128x128x64 w4 s4: OutOfResources: out of resource: shared memory, Required: 98304, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+compiled square 4096                  128x128x64 w4 s5: OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+compiled square 4096                  64x64x64 w4 s1: ok 8192 B LDS
+compiled square 4096                  64x64x64 w4 s2: ok 16384 B LDS
+compiled square 4096                  64x64x64 w4 s3: ok 32768 B LDS
+compiled square 4096                  64x64x64 w4 s4: ok 49152 B LDS
+compiled square 4096                  64x64x64 w4 s5: ok 65536 B LDS
+compiled square 4096                  128x128x32 w8 s1: ok 8192 B LDS
+compiled square 4096                  128x128x32 w8 s2: ok 16384 B LDS
+compiled square 4096                  128x128x32 w8 s3: ok 32768 B LDS
+compiled square 4096                  128x128x32 w8 s4: ok 49152 B LDS
+compiled square 4096                  128x128x32 w8 s5: ok 65536 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w4 s1: ok 8192 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w4 s2: ok 16384 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w4 s3: ok 32768 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w4 s4: ok 49152 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w4 s5: ok 65536 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x64 w4 s1: ok 16384 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x64 w4 s2: ok 32768 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x64 w4 s3: ok 65536 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x64 w4 s4: OutOfResources: out of resource: shared memory, Required: 98304, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+compiled MLP up-proj 8192x4096x1024   128x128x64 w4 s5: OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+compiled MLP up-proj 8192x4096x1024   64x64x64 w4 s1: ok 8192 B LDS
+compiled MLP up-proj 8192x4096x1024   64x64x64 w4 s2: ok 16384 B LDS
+compiled MLP up-proj 8192x4096x1024   64x64x64 w4 s3: ok 32768 B LDS
+compiled MLP up-proj 8192x4096x1024   64x64x64 w4 s4: ok 49152 B LDS
+compiled MLP up-proj 8192x4096x1024   64x64x64 w4 s5: ok 65536 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w8 s1: ok 8192 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w8 s2: ok 16384 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w8 s3: ok 32768 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w8 s4: ok 49152 B LDS
+compiled MLP up-proj 8192x4096x1024   128x128x32 w8 s5: ok 65536 B LDS
+compiled long K 256x256x65536         128x128x32 w4 s1: ok 8192 B LDS
+compiled long K 256x256x65536         128x128x32 w4 s2: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x32 w4 s3: ok 32768 B LDS
+compiled long K 256x256x65536         128x128x32 w4 s4: ok 49152 B LDS
+compiled long K 256x256x65536         128x128x32 w4 s5: ok 65536 B LDS
+compiled long K 256x256x65536         128x128x64 w4 s1: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x64 w4 s2: ok 32768 B LDS
+compiled long K 256x256x65536         128x128x64 w4 s3: ok 65536 B LDS
+compiled long K 256x256x65536         128x128x64 w4 s4: OutOfResources: out of resource: shared memory, Required: 98304, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+compiled long K 256x256x65536         128x128x64 w4 s5: OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+compiled long K 256x256x65536         64x64x64 w4 s1: ok 8192 B LDS
+compiled long K 256x256x65536         64x64x64 w4 s2: ok 16384 B LDS
+compiled long K 256x256x65536         64x64x64 w4 s3: ok 32768 B LDS
+compiled long K 256x256x65536         64x64x64 w4 s4: ok 49152 B LDS
+compiled long K 256x256x65536         64x64x64 w4 s5: ok 65536 B LDS
+compiled long K 256x256x65536         128x128x32 w8 s1: ok 8192 B LDS
+compiled long K 256x256x65536         128x128x32 w8 s2: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x32 w8 s3: ok 32768 B LDS
+compiled long K 256x256x65536         128x128x32 w8 s4: ok 49152 B LDS
+compiled long K 256x256x65536         128x128x32 w8 s5: ok 65536 B LDS
+compiled square 4096                  128x128x32 w1 s2: ok 16384 B LDS
+compiled square 4096                  128x128x32 w2 s2: ok 16384 B LDS
+compiled square 4096                  128x128x32 w4 s2: ok 16384 B LDS
+compiled square 4096                  128x128x32 w8 s2: ok 16384 B LDS
+compiled square 4096                  128x128x32 w16 s2: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x32 w1 s2: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x32 w2 s2: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x32 w4 s2: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x32 w8 s2: ok 16384 B LDS
+compiled long K 256x256x65536         128x128x32 w16 s2: ok 16384 B LDS
+part    shape                       BLOCK_M  BLOCK_N  BLOCK_K  num_warps  num_stages  shared_bytes  ms      tflops
+------  --------------------------  -------  -------  -------  ---------  ----------  ------------  ------  ------
+stages  square 4096                 128      128      32       4          1           8192          3.135   43.843
+stages  square 4096                 128      128      32       4          2           16384         3.088   44.501
+stages  square 4096                 128      128      32       4          3           32768         3.632   37.841
+stages  square 4096                 128      128      32       4          4           49152         3.840   35.793
+stages  square 4096                 128      128      32       4          5           65536         3.866   35.552
+stages  square 4096                 128      128      64       4          1           16384         11.807  11.640
+stages  square 4096                 128      128      64       4          2           32768         3.858   35.629
+stages  square 4096                 128      128      64       4          3           65536         4.245   32.379
+stages  square 4096                 64       64       64       4          1           8192          3.897   35.270
+stages  square 4096                 64       64       64       4          2           16384         4.450   30.885
+stages  square 4096                 64       64       64       4          3           32768         4.356   31.548
+stages  square 4096                 64       64       64       4          4           49152         4.953   27.748
+stages  square 4096                 64       64       64       4          5           65536         4.840   28.397
+stages  square 4096                 128      128      32       8          1           8192          3.267   42.075
+stages  square 4096                 128      128      32       8          2           16384         3.100   44.333
+stages  square 4096                 128      128      32       8          3           32768         3.456   39.766
+stages  square 4096                 128      128      32       8          4           49152         4.127   33.305
+stages  square 4096                 128      128      32       8          5           65536         4.141   33.186
+stages  MLP up-proj 8192x4096x1024  128      128      32       4          1           8192          1.614   42.587
+stages  MLP up-proj 8192x4096x1024  128      128      32       4          2           16384         1.606   42.778
+stages  MLP up-proj 8192x4096x1024  128      128      32       4          3           32768         1.837   37.399
+stages  MLP up-proj 8192x4096x1024  128      128      32       4          4           49152         2.102   32.685
+stages  MLP up-proj 8192x4096x1024  128      128      32       4          5           65536         1.961   35.046
+stages  MLP up-proj 8192x4096x1024  128      128      64       4          1           16384         4.460   15.406
+stages  MLP up-proj 8192x4096x1024  128      128      64       4          2           32768         2.077   33.083
+stages  MLP up-proj 8192x4096x1024  128      128      64       4          3           65536         2.347   29.286
+stages  MLP up-proj 8192x4096x1024  64       64       64       4          1           8192          1.887   36.413
+stages  MLP up-proj 8192x4096x1024  64       64       64       4          2           16384         2.039   33.705
+stages  MLP up-proj 8192x4096x1024  64       64       64       4          3           32768         2.013   34.137
+stages  MLP up-proj 8192x4096x1024  64       64       64       4          4           49152         2.658   25.849
+stages  MLP up-proj 8192x4096x1024  64       64       64       4          5           65536         2.507   27.407
+stages  MLP up-proj 8192x4096x1024  128      128      32       8          1           8192          1.897   36.218
+stages  MLP up-proj 8192x4096x1024  128      128      32       8          2           16384         1.647   41.721
+stages  MLP up-proj 8192x4096x1024  128      128      32       8          3           32768         1.952   35.202
+stages  MLP up-proj 8192x4096x1024  128      128      32       8          4           49152         1.944   35.348
+stages  MLP up-proj 8192x4096x1024  128      128      32       8          5           65536         1.883   36.493
+stages  long K 256x256x65536        128      128      32       4          1           8192          2.679   3.207 
+stages  long K 256x256x65536        128      128      32       4          2           16384         2.437   3.525 
+stages  long K 256x256x65536        128      128      32       4          3           32768         2.551   3.368 
+stages  long K 256x256x65536        128      128      32       4          4           49152         2.422   3.547 
+stages  long K 256x256x65536        128      128      32       4          5           65536         2.545   3.375 
+stages  long K 256x256x65536        128      128      64       4          1           16384         4.901   1.753 
+stages  long K 256x256x65536        128      128      64       4          2           32768         3.497   2.456 
+stages  long K 256x256x65536        128      128      64       4          3           65536         3.371   2.548 
+stages  long K 256x256x65536        64       64       64       4          1           8192          0.976   8.802 
+stages  long K 256x256x65536        64       64       64       4          2           16384         1.085   7.917 
+stages  long K 256x256x65536        64       64       64       4          3           32768         1.130   7.601 
+stages  long K 256x256x65536        64       64       64       4          4           49152         1.123   7.648 
+stages  long K 256x256x65536        64       64       64       4          5           65536         1.162   7.392 
+stages  long K 256x256x65536        128      128      32       8          1           8192          2.582   3.326 
+stages  long K 256x256x65536        128      128      32       8          2           16384         1.410   6.092 
+stages  long K 256x256x65536        128      128      32       8          3           32768         1.971   4.359 
+stages  long K 256x256x65536        128      128      32       8          4           49152         2.045   4.200 
+stages  long K 256x256x65536        128      128      32       8          5           65536         2.045   4.201 
+warps   square 4096                 128      128      32       1          2           16384         44.812  3.067 
+warps   square 4096                 128      128      32       2          2           16384         31.255  4.397 
+warps   square 4096                 128      128      32       4          2           16384         3.397   40.460
+warps   square 4096                 128      128      32       8          2           16384         3.080   44.630
+warps   square 4096                 128      128      32       16         2           16384         3.974   34.582
+warps   long K 256x256x65536        128      128      32       1          2           16384         40.152  0.214 
+warps   long K 256x256x65536        128      128      32       2          2           16384         14.961  0.574 
+warps   long K 256x256x65536        128      128      32       4          2           16384         2.391   3.592 
+warps   long K 256x256x65536        128      128      32       8          2           16384         1.385   6.203 
+warps   long K 256x256x65536        128      128      32       16         2           16384         2.317   3.708 
+refused: square 4096 128 128 64 4 4 OutOfResources: out of resource: shared memory, Required: 98304, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+refused: square 4096 128 128 64 4 5 OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+refused: MLP up-proj 8192x4096x1024 128 128 64 4 4 OutOfResources: out of resource: shared memory, Required: 98304, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+refused: MLP up-proj 8192x4096x1024 128 128 64 4 5 OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+refused: long K 256x256x65536 128 128 64 4 4 OutOfResources: out of resource: shared memory, Required: 98304, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+refused: long K 256x256x65536 128 128 64 4 5 OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+blas: {'square 4096': {'ms': 3.3728851079940796, 'tflops': 40.74818710730933}, 'MLP up-proj 8192x4096x1024': {'ms': 1.6680825352668762, 'tflops': 41.1966885829217}, 'long K 256x256x65536': {'ms': 0.9158610105514526, 'tflops': 9.379080988312715}} 
+info: {'warp_size': 32, 'shared_per_block_bytes': 65536, 'triton': '3.8.0'}
+saved /home/azureuser/gpu/results/hip_v710/e07_pipeline_stages.json

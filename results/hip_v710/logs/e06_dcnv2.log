@@ -1,0 +1,46 @@
+USDT:2026-11-27 14:04:18 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:18 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:19 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:19 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:19 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:19 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:19 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:19 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:21 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:21 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:21 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:21 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:23 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:23 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+[W1127 14:04:23.044201315 Context.cpp:599] Warning: Attempting to use CK GEMM on an unsupported architecture! Cannot set blas backend to CK (function operator())
+[W1127 14:04:23.044221775 Context.cpp:629] Warning: torch.backends.cuda.preferred_blas_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+USDT:2026-11-27 14:04:23 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:23 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:04:23 20353:20353 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:04:23 20353:20353 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+
+== DCNv2 ranker ==
+  v0 original: CPU, 24 threads                             10.10 ms/step       810,837/s  busy=  nan%  kernels/step=     0  loss=0.8543
+  v1 naive GPU port: CPU data, .to(cuda) per batch, float(loss)      3.87 ms/step     2,115,484/s  busy= 85.4%  kernels/step=    78  loss=0.8543
+  v2 data resident on GPU, no per-step sync                 3.71 ms/step     2,205,277/s  busy=100.0%  kernels/step=   156  loss=0.8520
+  v3 v2 + AMP fp16 (GradScaler)                             1.96 ms/step     4,171,086/s  busy=100.0%  kernels/step=   205  loss=0.8520
+  v4 v2 + fused Adam                                        3.37 ms/step     2,433,017/s  busy= 94.5%  kernels/step=    74  loss=0.8520
+  v5 v4 + torch.compile                                     3.08 ms/step     2,656,904/s  busy= 93.8%  kernels/step=    65  loss=0.8520
+  v6 v4 + torch.compile reduce-overhead (CUDA graphs)       3.24 ms/step     2,531,128/s  busy= 94.0%  kernels/step=    67  loss=0.8520
+  v7 v6 with batch 65536                                   25.54 ms/step     2,566,160/s  busy= 98.1%  kernels/step=    68  loss=0.8322
+  v8 v4 + preferred_blas_library=cublaslt (hipBLASLt on AMD)      2.33 ms/step     3,519,897/s  busy= 93.8%  kernels/step=    74  loss=0.8520
+  v9 v4 + TunableOp (benchmark every BLAS solution per shape)      1.86 ms/step     4,408,234/s  busy= 92.7%  kernels/step=    74  loss=0.8520
+variant                                                        step_ms  items_per_s  gpu_busy_pct  kernels_per_step  peak_mem_mb  loss_end
+-------------------------------------------------------------  -------  -----------  ------------  ----------------  -----------  --------
+v0 original: CPU, 24 threads                                   10.103   810837                                                    0.854   
+v1 naive GPU port: CPU data, .to(cuda) per batch, float(loss)  3.872    2115484      85.353        78.000            86.654       0.854   
+v2 data resident on GPU, no per-step sync                      3.715    2205277      100.000       156.000           231.220      0.852   
+v3 v2 + AMP fp16 (GradScaler)                                  1.964    4171086      100.000       205.000           225.142      0.852   
+v4 v2 + fused Adam                                             3.367    2433017      94.519        74.000            231.226      0.852   
+v5 v4 + torch.compile                                          3.083    2656904      93.800        65.000            226.116      0.852   
+v6 v4 + torch.compile reduce-overhead (CUDA graphs)            3.237    2531128      94.025        67.000            212.901      0.852   
+v7 v6 with batch 65536                                         25.539   2566160      98.068        68.000            300.963      0.832   
+v8 v4 + preferred_blas_library=cublaslt (hipBLASLt on AMD)     2.327    3519897      93.801        74.000            323.545      0.852   
+v9 v4 + TunableOp (benchmark every BLAS solution per shape)    1.858    4408234      92.699        74.000            390.653      0.852   
+saved /home/azureuser/gpu/results/hip_v710/e06_training_dcnv2.json

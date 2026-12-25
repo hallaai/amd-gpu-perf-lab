@@ -1,0 +1,51 @@
+{
+  "device": {
+    "backend": "hip",
+    "device": "AMD Radeon Pro V710 MxGPU",
+    "gpu": "V710",
+    "arch": "gfx1101",
+    "sm_or_cu_count": 27,
+    "memory_gb": 27.0,
+    "torch": "2.14.1+rocm7.2",
+    "gpu_runtime": "7.2.53211",
+    "triton": "3.8.0"
+  },
+  "results": [
+    {
+      "variant": "eager torch (3 kernels)",
+      "ms": 5.42831563949585,
+      "kernels": 3,
+      "useful_gbps": 148.35290014100804,
+      "pct_peak_bw": 33.11448663861786,
+      "kernel_names": [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>) [clone .kd]",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>) [clone .kd]",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>) [clone .kd]"
+      ]
+    },
+    {
+      "variant": "Triton fused (hand-written)",
+      "ms": 2.342587947845459,
+      "kernels": 1,
+      "useful_gbps": 343.767826834703,
+      "pct_peak_bw": 76.73388991846049,
+      "kernel_names": [
+        "fused_scale_bias_relu_kernel.kd"
+      ]
+    },
+    {
+      "variant": "torch.compile (generated Triton)",
+      "ms": 2.2906280755996704,
+      "kernels": 1,
+      "useful_gbps": 351.5657459097441,
+      "pct_peak_bw": 78.4744968548536,
+      "kernel_names": [
+        "triton_poi_fused_add_mul_relu_0.kd"
+      ]
+    },
+    {
+      "variant": "add (Triton, tutorial example)",
+      "ms": 2.341068983078003
+    }
+  ]
+}

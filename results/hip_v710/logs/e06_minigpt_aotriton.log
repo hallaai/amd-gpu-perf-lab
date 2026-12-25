@@ -1,0 +1,22 @@
+USDT:2026-11-27 14:05:50 20878:20878 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:05:51 20878:20878 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:05:55 20878:20878 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:05:55 20878:20878 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:05:59 20878:20878 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:06:00 20878:20878 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-27 14:06:06 20878:20878 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 14:06:06 20878:20878 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'backend': 'hip', 'device': 'AMD Radeon Pro V710 MxGPU', 'gpu': 'V710', 'arch': 'gfx1101', 'sm_or_cu_count': 27, 'memory_gb': 27.0, 'torch': '2.14.1+rocm7.2', 'gpu_runtime': '7.2.53211', 'triton': '3.8.0'}
+
+== MiniGPT ==
+  v1 + scaled_dot_product_attention                       240.38 ms/step        68,158/s  busy=100.0%  kernels/step=   911  loss=3.3212
+  v2 + AMP fp16                                            71.72 ms/step       228,458/s  busy=100.0%  kernels/step=  1047  loss=3.3212
+  v3 + fused AdamW                                         70.44 ms/step       232,593/s  busy= 98.5%  kernels/step=   445  loss=3.3212
+  v4 + torch.compile                                       81.20 ms/step       201,764/s  busy=100.0%  kernels/step=   412  loss=3.3212
+variant                            step_ms  items_per_s  gpu_busy_pct  kernels_per_step  peak_mem_mb  loss_end
+---------------------------------  -------  -----------  ------------  ----------------  -----------  --------
+v1 + scaled_dot_product_attention  240.382  68158        100.000       911.000           2769         3.321   
+v2 + AMP fp16                      71.716   228458       100.000       1047              1702         3.321   
+v3 + fused AdamW                   70.440   232593       98.463        445.000           1702         3.321   
+v4 + torch.compile                 81.204   201764       99.997        412.000           2290         3.321   
+saved /home/azureuser/gpu/results/hip_v710/e06_training_minigpt_aotriton.json

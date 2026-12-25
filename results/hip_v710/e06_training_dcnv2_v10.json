@@ -1,0 +1,33 @@
+{
+  "device": {
+    "backend": "hip",
+    "device": "AMD Radeon Pro V710 MxGPU",
+    "gpu": "V710",
+    "arch": "gfx1101",
+    "sm_or_cu_count": 27,
+    "memory_gb": 27.0,
+    "torch": "2.14.1+rocm7.2",
+    "gpu_runtime": "7.2.53211",
+    "triton": "3.8.0"
+  },
+  "results": {
+    "dcnv2": [
+      {
+        "workload": "dcnv2",
+        "variant": "v10 v4 + torch.compile max-autotune (Triton GEMM templates)",
+        "step_ms": 1.1658562249976967,
+        "items_per_s": 7026595.410610072,
+        "loss_end": 0.8520100712776184,
+        "peak_mem_mb": 193.689088,
+        "gpu_busy_pct": 86.97547589986945,
+        "kernels_per_step": 61.0,
+        "kernel_ms_per_step": 1.0140089999999995,
+        "top_kernels": [
+          "triton_tem_fused_mm_mul_slice_t_unsqueeze_4.kd",
+          "triton_tem_fused_mm_t_10.kd",
+          "triton_tem_fused_mm_t_threshold_backward_15.kd"
+        ]
+      }
+    ]
+  }
+}
